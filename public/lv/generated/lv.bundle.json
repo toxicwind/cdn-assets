@@ -1,0 +1,58 @@
+{
+  "generatedAt": "2026-01-08T09:10:10.231Z",
+  "runLabel": "pages",
+  "mode": "pages",
+  "dataset": {
+    "fileCount": 596,
+    "totalBytes": 158906710
+  },
+  "archive": {
+    "path": "generated/lv.bundle.tgz",
+    "size": 20184209,
+    "sha256": "5c1929dde9ad8c7ddb389d0b13c316bdab342bd37f1c0e01bd06e9de8380812d"
+  },
+  "summary": {
+    "version": "2025.09.21-pw",
+    "generatedAt": "2026-01-08T09:10:09.931Z",
+    "totals": {
+      "hosts": 182,
+      "hostsActive": 178,
+      "sitemapsProcessed": 173,
+      "itemsFound": 220318,
+      "newItems": 151357,
+      "duplicates": 68961,
+      "pages": 0,
+      "images": 0,
+      "pageSnapshots": 0,
+      "pageSnapshotsCaptured": 0,
+      "imageSnapshots": 0,
+      "imageSnapshotsCaptured": 0
+    }
+  },
+  "history": {
+    "latest": {
+      "name": "lv-20260108T091010Z-pages-pages.tgz",
+      "path": "generated/archives/lv-20260108T091010Z-pages-pages.tgz",
+      "legacyPath": "generated/bundles/lv-20260108T091010Z-pages-pages.tgz",
+      "size": 20184209,
+      "sha256": "5c1929dde9ad8c7ddb389d0b13c316bdab342bd37f1c0e01bd06e9de8380812d",
+      "generatedAt": "2026-01-08T09:10:10.231Z",
+      "mode": "pages",
+      "label": "pages"
+    },
+    "entries": [
+      {
+        "name": "lv-20260108T091010Z-pages-pages.tgz",
+        "path": "generated/archives/lv-20260108T091010Z-pages-pages.tgz",
+        "legacyPath": "generated/bundles/lv-20260108T091010Z-pages-pages.tgz",
+        "size": 20184209,
+        "sha256": "5c1929dde9ad8c7ddb389d0b13c316bdab342bd37f1c0e01bd06e9de8380812d",
+        "generatedAt": "2026-01-08T09:10:10.231Z",
+        "mode": "pages",
+        "label": "pages"
+      }
+    ],
+    "manifestPath": "generated/archives/history.json",
+    "directory": "generated/archives"
+  }
+}

@@ -1,0 +1,1530 @@
+{
+  "generatedAt": "2026-01-08T09:10:09.931Z",
+  "version": "2025.09.21-pw",
+  "totals": {
+    "hosts": 182,
+    "hostsActive": 178,
+    "sitemapsProcessed": 173,
+    "itemsFound": 220318,
+    "newItems": 151357,
+    "duplicates": 68961,
+    "pages": 0,
+    "images": 0,
+    "pageSnapshots": 0,
+    "pageSnapshotsCaptured": 0,
+    "imageSnapshots": 0,
+    "imageSnapshotsCaptured": 0
+  },
+  "bans": {
+    "zeroContentSitemaps": [
+      "int.as-api.louisvuitton.com",
+      "iot-prp.louisvuitton.com",
+      "lv-iot-services-ncc-prp.louisvuitton.com",
+      "prp.as-api.louisvuitton.com"
+    ],
+    "count": 4,
+    "candidates": [
+      "advisor-prp.louisvuitton.com",
+      "ap-ppt.louisvuitton.com",
+      "as-api.louisvuitton.com",
+      "au-i3f.louisvuitton.com",
+      "au-ppt.louisvuitton.com",
+      "br-i3f.louisvuitton.com",
+      "br-ppt.louisvuitton.com",
+      "ca-i3f.louisvuitton.com",
+      "ca-ppt.louisvuitton.com",
+      "connect-org-dev-linestudio.louisvuitton.com",
+      "connect-org-int-linestudio.louisvuitton.com",
+      "connect-org-prd-linestudio.louisvuitton.com",
+      "connect-org-prp-linestudio.louisvuitton.com",
+      "de-i3f.louisvuitton.com",
+      "de-ppt.louisvuitton.com",
+      "dev.eu-api.louisvuitton.com",
+      "en-i3f.louisvuitton.com",
+      "en-ppt.louisvuitton.com",
+      "es-i3f.louisvuitton.com",
+      "es-ppt.louisvuitton.com",
+      "eu-api.louisvuitton.com",
+      "eu-i3f.louisvuitton.com",
+      "eu-ppt.louisvuitton.com",
+      "fr-i3f.louisvuitton.com",
+      "fr-ppt.louisvuitton.com",
+      "hk-i3f.louisvuitton.com",
+      "hk-ppt.louisvuitton.com",
+      "hwperso-prp.louisvuitton.com",
+      "id-ppt.louisvuitton.com",
+      "in-ppt.louisvuitton.com",
+      "int.as-api.louisvuitton.com",
+      "int.eu-api.louisvuitton.com",
+      "int.us-api.louisvuitton.com",
+      "int2.eu-api.louisvuitton.com",
+      "int3.eu-api.louisvuitton.com",
+      "int4.eu-api.louisvuitton.com",
+      "int5.eu-api.louisvuitton.com",
+      "int6.eu-api.louisvuitton.com",
+      "iot-dev.louisvuitton.com",
+      "iot-prp.louisvuitton.com",
+      "iot.louisvuitton.com",
+      "it-i3f.louisvuitton.com",
+      "it-ppt.louisvuitton.com",
+      "jp-i3f.louisvuitton.com",
+      "jp-ppt.louisvuitton.com",
+      "kr-i3f.louisvuitton.com",
+      "kr-ppt.louisvuitton.com",
+      "la-ppt.louisvuitton.com",
+      "louisworldays2024.louisvuitton.com",
+      "lv-iot-services-ncc-dev.louisvuitton.com",
+      "lv-iot-services-ncc-prp.louisvuitton.com",
+      "lv-iot-services-prp.louisvuitton.com",
+      "lv-iot-services.louisvuitton.com",
+      "me-ppt.louisvuitton.com",
+      "my-ppt.louisvuitton.com",
+      "myreport-prp.louisvuitton.com",
+      "myreport.louisvuitton.com",
+      "nowyours.louisvuitton.com",
+      "nz-ppt.louisvuitton.com",
+      "org-b2c-t1p.louisvuitton.com",
+      "org-b2c-tpt.louisvuitton.com",
+      "org-b2c-tqt.louisvuitton.com",
+      "org-catalog-wecom-prp.louisvuitton.com",
+      "org-catalog-wecom.louisvuitton.com",
+      "org-client-perso.louisvuitton.com",
+      "org-content-linestudio-int.louisvuitton.com",
+      "org-content-linestudio-prp.louisvuitton.com",
+      "org-front-2.louisvuitton.com",
+      "org-front-hidden-tqt.louisvuitton.com",
+      "org-front-hidden.louisvuitton.com",
+      "org-front-t1f.louisvuitton.com",
+      "org-front-t1i.louisvuitton.com",
+      "org-front-t2f.louisvuitton.com",
+      "org-front-t2i.louisvuitton.com",
+      "org-front-t3f.louisvuitton.com",
+      "org-front-t3i.louisvuitton.com",
+      "org-front-t4f.louisvuitton.com",
+      "org-front-t4i.louisvuitton.com",
+      "org-front-t5i.louisvuitton.com",
+      "org-front-t6i.louisvuitton.com",
+      "org-front-tqt-2.louisvuitton.com",
+      "org-front-tqt.louisvuitton.com",
+      "org-front.louisvuitton.com",
+      "org-int-client-perso.louisvuitton.com",
+      "org-int-product-perso-public.louisvuitton.com",
+      "org-int-remote-configurator.louisvuitton.com",
+      "org-int-remote-product-perso.louisvuitton.com",
+      "org-product-perso-public.louisvuitton.com",
+      "org-prp-client-perso.louisvuitton.com",
+      "org-prp-product-perso-public.louisvuitton.com",
+      "org-prp-remote-configurator.louisvuitton.com",
+      "org-prp-remote-product-perso.louisvuitton.com",
+      "org-prw-front-t1f.louisvuitton.com",
+      "org-prw-front-t2f.louisvuitton.com",
+      "org-prw-front-t3f.louisvuitton.com",
+      "org-prw-front-tqt.louisvuitton.com",
+      "org-remote-configurator.louisvuitton.com",
+      "org-remote-product-perso.louisvuitton.com",
+      "org-www.louisvuitton.com",
+      "pass-prp.louisvuitton.com",
+      "perf.eu-api.louisvuitton.com",
+      "productsvisualsearch.louisvuitton.com",
+      "prp.as-api.louisvuitton.com",
+      "prp.eu-api.louisvuitton.com",
+      "prp.us-api.louisvuitton.com",
+      "prp2.eu-api.louisvuitton.com",
+      "prp3.eu-api.louisvuitton.com",
+      "ru-i3f.louisvuitton.com",
+      "ru-ppt.louisvuitton.com",
+      "secure-i3f.louisvuitton.com",
+      "secure-ppt.louisvuitton.com",
+      "sg-ppt.louisvuitton.com",
+      "skylims-prp.louisvuitton.com",
+      "survey-org-dev-linestudio.louisvuitton.com",
+      "survey-org-int-linestudio.louisvuitton.com",
+      "survey-org-prd-linestudio.louisvuitton.com",
+      "survey-org-prp-linestudio.louisvuitton.com",
+      "th-ppt.louisvuitton.com",
+      "tracker.piis.louisvuitton.com",
+      "tw-i3f.louisvuitton.com",
+      "tw-ppt.louisvuitton.com",
+      "uk-i3f.louisvuitton.com",
+      "uk-ppt.louisvuitton.com",
+      "unlockoperations.louisvuitton.com",
+      "us-api.louisvuitton.com",
+      "us-i3f.louisvuitton.com",
+      "us-ppt.louisvuitton.com",
+      "vip-shop.louisvuitton.com",
+      "vn-ppt.louisvuitton.com",
+      "vpsummer.louisvuitton.com",
+      "webapp.louisworldays2024.louisvuitton.com",
+      "www-i3f.louisvuitton.com",
+      "www-ppt.louisvuitton.com",
+      "vpsummer.louisvuitton.com"
+    ],
+    "preservedDueToHistory": [],
+    "skippedDueToErrors": [
+      "advisor-prp.louisvuitton.com",
+      "ap-ppt.louisvuitton.com",
+      "as-api.louisvuitton.com",
+      "au-i3f.louisvuitton.com",
+      "au-ppt.louisvuitton.com",
+      "br-i3f.louisvuitton.com",
+      "br-ppt.louisvuitton.com",
+      "ca-i3f.louisvuitton.com",
+      "ca-ppt.louisvuitton.com",
+      "connect-org-dev-linestudio.louisvuitton.com",
+      "connect-org-int-linestudio.louisvuitton.com",
+      "connect-org-prd-linestudio.louisvuitton.com",
+      "connect-org-prp-linestudio.louisvuitton.com",
+      "de-i3f.louisvuitton.com",
+      "de-ppt.louisvuitton.com",
+      "dev.eu-api.louisvuitton.com",
+      "en-i3f.louisvuitton.com",
+      "en-ppt.louisvuitton.com",
+      "es-i3f.louisvuitton.com",
+      "es-ppt.louisvuitton.com",
+      "eu-api.louisvuitton.com",
+      "eu-i3f.louisvuitton.com",
+      "eu-ppt.louisvuitton.com",
+      "fr-i3f.louisvuitton.com",
+      "fr-ppt.louisvuitton.com",
+      "hk-i3f.louisvuitton.com",
+      "hk-ppt.louisvuitton.com",
+      "hwperso-prp.louisvuitton.com",
+      "id-ppt.louisvuitton.com",
+      "in-ppt.louisvuitton.com",
+      "int.eu-api.louisvuitton.com",
+      "int.us-api.louisvuitton.com",
+      "int2.eu-api.louisvuitton.com",
+      "int3.eu-api.louisvuitton.com",
+      "int4.eu-api.louisvuitton.com",
+      "int5.eu-api.louisvuitton.com",
+      "int6.eu-api.louisvuitton.com",
+      "iot-dev.louisvuitton.com",
+      "iot.louisvuitton.com",
+      "it-i3f.louisvuitton.com",
+      "it-ppt.louisvuitton.com",
+      "jp-i3f.louisvuitton.com",
+      "jp-ppt.louisvuitton.com",
+      "kr-i3f.louisvuitton.com",
+      "kr-ppt.louisvuitton.com",
+      "la-ppt.louisvuitton.com",
+      "louisworldays2024.louisvuitton.com",
+      "lv-iot-services-ncc-dev.louisvuitton.com",
+      "lv-iot-services-prp.louisvuitton.com",
+      "lv-iot-services.louisvuitton.com",
+      "me-ppt.louisvuitton.com",
+      "my-ppt.louisvuitton.com",
+      "myreport-prp.louisvuitton.com",
+      "myreport.louisvuitton.com",
+      "nowyours.louisvuitton.com",
+      "nz-ppt.louisvuitton.com",
+      "org-b2c-t1p.louisvuitton.com",
+      "org-b2c-tpt.louisvuitton.com",
+      "org-b2c-tqt.louisvuitton.com",
+      "org-catalog-wecom-prp.louisvuitton.com",
+      "org-catalog-wecom.louisvuitton.com",
+      "org-client-perso.louisvuitton.com",
+      "org-content-linestudio-int.louisvuitton.com",
+      "org-content-linestudio-prp.louisvuitton.com",
+      "org-front-2.louisvuitton.com",
+      "org-front-hidden-tqt.louisvuitton.com",
+      "org-front-hidden.louisvuitton.com",
+      "org-front-t1f.louisvuitton.com",
+      "org-front-t1i.louisvuitton.com",
+      "org-front-t2f.louisvuitton.com",
+      "org-front-t2i.louisvuitton.com",
+      "org-front-t3f.louisvuitton.com",
+      "org-front-t3i.louisvuitton.com",
+      "org-front-t4f.louisvuitton.com",
+      "org-front-t4i.louisvuitton.com",
+      "org-front-t5i.louisvuitton.com",
+      "org-front-t6i.louisvuitton.com",
+      "org-front-tqt-2.louisvuitton.com",
+      "org-front-tqt.louisvuitton.com",
+      "org-front.louisvuitton.com",
+      "org-int-client-perso.louisvuitton.com",
+      "org-int-product-perso-public.louisvuitton.com",
+      "org-int-remote-configurator.louisvuitton.com",
+      "org-int-remote-product-perso.louisvuitton.com",
+      "org-product-perso-public.louisvuitton.com",
+      "org-prp-client-perso.louisvuitton.com",
+      "org-prp-product-perso-public.louisvuitton.com",
+      "org-prp-remote-configurator.louisvuitton.com",
+      "org-prp-remote-product-perso.louisvuitton.com",
+      "org-prw-front-t1f.louisvuitton.com",
+      "org-prw-front-t2f.louisvuitton.com",
+      "org-prw-front-t3f.louisvuitton.com",
+      "org-prw-front-tqt.louisvuitton.com",
+      "org-remote-configurator.louisvuitton.com",
+      "org-remote-product-perso.louisvuitton.com",
+      "org-www.louisvuitton.com",
+      "pass-prp.louisvuitton.com",
+      "perf.eu-api.louisvuitton.com",
+      "productsvisualsearch.louisvuitton.com",
+      "prp.eu-api.louisvuitton.com",
+      "prp.us-api.louisvuitton.com",
+      "prp2.eu-api.louisvuitton.com",
+      "prp3.eu-api.louisvuitton.com",
+      "ru-i3f.louisvuitton.com",
+      "ru-ppt.louisvuitton.com",
+      "secure-i3f.louisvuitton.com",
+      "secure-ppt.louisvuitton.com",
+      "sg-ppt.louisvuitton.com",
+      "skylims-prp.louisvuitton.com",
+      "survey-org-dev-linestudio.louisvuitton.com",
+      "survey-org-int-linestudio.louisvuitton.com",
+      "survey-org-prd-linestudio.louisvuitton.com",
+      "survey-org-prp-linestudio.louisvuitton.com",
+      "th-ppt.louisvuitton.com",
+      "tracker.piis.louisvuitton.com",
+      "tw-i3f.louisvuitton.com",
+      "tw-ppt.louisvuitton.com",
+      "uk-i3f.louisvuitton.com",
+      "uk-ppt.louisvuitton.com",
+      "unlockoperations.louisvuitton.com",
+      "us-api.louisvuitton.com",
+      "us-i3f.louisvuitton.com",
+      "us-ppt.louisvuitton.com",
+      "vip-shop.louisvuitton.com",
+      "vn-ppt.louisvuitton.com",
+      "vpsummer.louisvuitton.com",
+      "webapp.louisworldays2024.louisvuitton.com",
+      "www-i3f.louisvuitton.com",
+      "www-ppt.louisvuitton.com",
+      "vpsummer.louisvuitton.com"
+    ],
+    "skippedDueToUnknownHistory": [],
+    "massRemovalSafeguardTriggered": false,
+    "massRemovalSafeguardHosts": [],
+    "skippedRewrite": false
+  },
+  "sitemaps": [
+    {
+      "host": "hk.louisvuitton.com",
+      "url": "https://hk.louisvuitton.com/content/louisvuitton/sitemap/eng_HK/sitemap-product.xml",
+      "itemCount": 6804,
+      "newItems": 6062,
+      "duplicates": 742
+    },
+    {
+      "host": "hk.louisvuitton.com",
+      "url": "https://hk.louisvuitton.com/content/louisvuitton/sitemap/zht_HK/sitemap-product.xml",
+      "itemCount": 6780,
+      "newItems": 6048,
+      "duplicates": 732
+    },
+    {
+      "host": "it.louisvuitton.com",
+      "url": "https://it.louisvuitton.com/content/louisvuitton/sitemap/ita_IT/sitemap-image.xml",
+      "itemCount": 6502,
+      "newItems": 4885,
+      "duplicates": 1617
+    },
+    {
+      "host": "de.louisvuitton.com",
+      "url": "https://de.louisvuitton.com/content/louisvuitton/sitemap/deu_DE/sitemap-image.xml",
+      "itemCount": 6501,
+      "newItems": 4799,
+      "duplicates": 1702
+    },
+    {
+      "host": "it.louisvuitton.com",
+      "url": "https://it.louisvuitton.com/content/louisvuitton/sitemap/ita_IT/sitemap-product.xml",
+      "itemCount": 6500,
+      "newItems": 5793,
+      "duplicates": 707
+    },
+    {
+      "host": "de.louisvuitton.com",
+      "url": "https://de.louisvuitton.com/content/louisvuitton/sitemap/deu_DE/sitemap-product.xml",
+      "itemCount": 6499,
+      "newItems": 5791,
+      "duplicates": 708
+    },
+    {
+      "host": "fr.louisvuitton.com",
+      "url": "https://fr.louisvuitton.com/content/louisvuitton/sitemap/fra_FR/sitemap-image.xml",
+      "itemCount": 6491,
+      "newItems": 5467,
+      "duplicates": 1024
+    },
+    {
+      "host": "fr.louisvuitton.com",
+      "url": "https://fr.louisvuitton.com/content/louisvuitton/sitemap/fra_FR/sitemap-product.xml",
+      "itemCount": 6489,
+      "newItems": 5777,
+      "duplicates": 712
+    },
+    {
+      "host": "es.louisvuitton.com",
+      "url": "https://es.louisvuitton.com/content/louisvuitton/sitemap/esp_ES/sitemap-image.xml",
+      "itemCount": 6489,
+      "newItems": 5656,
+      "duplicates": 833
+    },
+    {
+      "host": "es.louisvuitton.com",
+      "url": "https://es.louisvuitton.com/content/louisvuitton/sitemap/esp_ES/sitemap-product.xml",
+      "itemCount": 6487,
+      "newItems": 5768,
+      "duplicates": 719
+    },
+    {
+      "host": "uk.louisvuitton.com",
+      "url": "https://uk.louisvuitton.com/content/louisvuitton/sitemap/eng_GB/sitemap-product.xml",
+      "itemCount": 6482,
+      "newItems": 5741,
+      "duplicates": 741
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-image.xml",
+      "itemCount": 6473,
+      "newItems": 3413,
+      "duplicates": 3060
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-product.xml",
+      "itemCount": 6471,
+      "newItems": 5736,
+      "duplicates": 735
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-product.xml",
+      "itemCount": 6471,
+      "newItems": 0,
+      "duplicates": 6471
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-product.xml",
+      "itemCount": 6471,
+      "newItems": 0,
+      "duplicates": 6471
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-product.xml",
+      "itemCount": 6471,
+      "newItems": 0,
+      "duplicates": 6471
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-product.xml",
+      "itemCount": 6471,
+      "newItems": 0,
+      "duplicates": 6471
+    },
+    {
+      "host": "kr.louisvuitton.com",
+      "url": "https://kr.louisvuitton.com/content/louisvuitton/sitemap/kor_KR/sitemap-product.xml",
+      "itemCount": 6375,
+      "newItems": 5650,
+      "duplicates": 725
+    },
+    {
+      "host": "jp.louisvuitton.com",
+      "url": "https://jp.louisvuitton.com/content/louisvuitton/sitemap/jpn_JP/sitemap-product.xml",
+      "itemCount": 6141,
+      "newItems": 5431,
+      "duplicates": 710
+    },
+    {
+      "host": "sg.louisvuitton.com",
+      "url": "https://sg.louisvuitton.com/content/louisvuitton/sitemap/eng_SG/sitemap-product.xml",
+      "itemCount": 6123,
+      "newItems": 5435,
+      "duplicates": 688
+    },
+    {
+      "host": "au.louisvuitton.com",
+      "url": "https://au.louisvuitton.com/content/louisvuitton/sitemap/eng_AU/sitemap-product.xml",
+      "itemCount": 6075,
+      "newItems": 5413,
+      "duplicates": 662
+    },
+    {
+      "host": "us.louisvuitton.com",
+      "url": "https://us.louisvuitton.com/content/louisvuitton/sitemap/eng_US/sitemap-image.xml",
+      "itemCount": 6002,
+      "newItems": 3821,
+      "duplicates": 2181
+    },
+    {
+      "host": "us.louisvuitton.com",
+      "url": "https://us.louisvuitton.com/content/louisvuitton/sitemap/eng_US/sitemap-product.xml",
+      "itemCount": 6001,
+      "newItems": 5290,
+      "duplicates": 711
+    },
+    {
+      "host": "ca.louisvuitton.com",
+      "url": "https://ca.louisvuitton.com/content/louisvuitton/sitemap/eng_CA/sitemap-product.xml",
+      "itemCount": 5864,
+      "newItems": 5253,
+      "duplicates": 611
+    },
+    {
+      "host": "ca.louisvuitton.com",
+      "url": "https://ca.louisvuitton.com/content/louisvuitton/sitemap/fra_CA/sitemap-product.xml",
+      "itemCount": 5846,
+      "newItems": 5218,
+      "duplicates": 628
+    },
+    {
+      "host": "br.louisvuitton.com",
+      "url": "https://br.louisvuitton.com/content/louisvuitton/sitemap/por_BR/sitemap-product.xml",
+      "itemCount": 5409,
+      "newItems": 4795,
+      "duplicates": 614
+    },
+    {
+      "host": "la.louisvuitton.com",
+      "url": "https://la.louisvuitton.com/content/louisvuitton/sitemap/esp_MX/sitemap-image.xml",
+      "itemCount": 3700,
+      "newItems": 2601,
+      "duplicates": 1099
+    },
+    {
+      "host": "la.louisvuitton.com",
+      "url": "https://la.louisvuitton.com/content/louisvuitton/sitemap/esp_MX/sitemap-product.xml",
+      "itemCount": 3699,
+      "newItems": 3289,
+      "duplicates": 410
+    },
+    {
+      "host": "la.louisvuitton.com",
+      "url": "https://la.louisvuitton.com/content/louisvuitton/sitemap/esp_MX/sitemap-product.xml",
+      "itemCount": 3699,
+      "newItems": 0,
+      "duplicates": 3699
+    },
+    {
+      "host": "eu.louisvuitton.com",
+      "url": "https://eu.louisvuitton.com/content/louisvuitton/sitemap/eng_E1/sitemap-content.xml",
+      "itemCount": 1367,
+      "newItems": 1203,
+      "duplicates": 164
+    },
+    {
+      "host": "kr.louisvuitton.com",
+      "url": "https://kr.louisvuitton.com/content/louisvuitton/sitemap/kor_KR/sitemap-content.xml",
+      "itemCount": 1361,
+      "newItems": 1209,
+      "duplicates": 152
+    },
+    {
+      "host": "fr.louisvuitton.com",
+      "url": "https://fr.louisvuitton.com/content/louisvuitton/sitemap/fra_FR/sitemap-content.xml",
+      "itemCount": 1351,
+      "newItems": 1220,
+      "duplicates": 131
+    },
+    {
+      "host": "tw.louisvuitton.com",
+      "url": "https://tw.louisvuitton.com/content/louisvuitton/sitemap/zht_TW/sitemap-content.xml",
+      "itemCount": 1325,
+      "newItems": 1180,
+      "duplicates": 145
+    },
+    {
+      "host": "jp.louisvuitton.com",
+      "url": "https://jp.louisvuitton.com/content/louisvuitton/sitemap/jpn_JP/sitemap-content.xml",
+      "itemCount": 1316,
+      "newItems": 1195,
+      "duplicates": 121
+    },
+    {
+      "host": "de.louisvuitton.com",
+      "url": "https://de.louisvuitton.com/content/louisvuitton/sitemap/deu_DE/sitemap-content.xml",
+      "itemCount": 1290,
+      "newItems": 1138,
+      "duplicates": 152
+    },
+    {
+      "host": "au.louisvuitton.com",
+      "url": "https://au.louisvuitton.com/content/louisvuitton/sitemap/eng_AU/sitemap-content.xml",
+      "itemCount": 1273,
+      "newItems": 1133,
+      "duplicates": 140
+    },
+    {
+      "host": "uk.louisvuitton.com",
+      "url": "https://uk.louisvuitton.com/content/louisvuitton/sitemap/eng_GB/sitemap-content.xml",
+      "itemCount": 1272,
+      "newItems": 1130,
+      "duplicates": 142
+    },
+    {
+      "host": "br.louisvuitton.com",
+      "url": "https://br.louisvuitton.com/content/louisvuitton/sitemap/por_BR/sitemap-content.xml",
+      "itemCount": 1252,
+      "newItems": 1114,
+      "duplicates": 138
+    },
+    {
+      "host": "br.louisvuitton.com",
+      "url": "https://br.louisvuitton.com/content/louisvuitton/sitemap/por_BR/sitemap-content.xml",
+      "itemCount": 1252,
+      "newItems": 0,
+      "duplicates": 1252
+    },
+    {
+      "host": "es.louisvuitton.com",
+      "url": "https://es.louisvuitton.com/content/louisvuitton/sitemap/esp_ES/sitemap-content.xml",
+      "itemCount": 1238,
+      "newItems": 1100,
+      "duplicates": 138
+    },
+    {
+      "host": "it.louisvuitton.com",
+      "url": "https://it.louisvuitton.com/content/louisvuitton/sitemap/ita_IT/sitemap-content.xml",
+      "itemCount": 1219,
+      "newItems": 1071,
+      "duplicates": 148
+    },
+    {
+      "host": "hk.louisvuitton.com",
+      "url": "https://hk.louisvuitton.com/content/louisvuitton/sitemap/eng_HK/sitemap-content.xml",
+      "itemCount": 988,
+      "newItems": 888,
+      "duplicates": 100
+    },
+    {
+      "host": "hk.louisvuitton.com",
+      "url": "https://hk.louisvuitton.com/content/louisvuitton/sitemap/zht_HK/sitemap-content.xml",
+      "itemCount": 985,
+      "newItems": 871,
+      "duplicates": 114
+    },
+    {
+      "host": "sg.louisvuitton.com",
+      "url": "https://sg.louisvuitton.com/content/louisvuitton/sitemap/eng_SG/sitemap-content.xml",
+      "itemCount": 950,
+      "newItems": 832,
+      "duplicates": 118
+    },
+    {
+      "host": "us.louisvuitton.com",
+      "url": "https://us.louisvuitton.com/content/louisvuitton/sitemap/eng_US/sitemap-content.xml",
+      "itemCount": 910,
+      "newItems": 810,
+      "duplicates": 100
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-content.xml",
+      "itemCount": 909,
+      "newItems": 826,
+      "duplicates": 83
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-content.xml",
+      "itemCount": 909,
+      "newItems": 0,
+      "duplicates": 909
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-content.xml",
+      "itemCount": 909,
+      "newItems": 0,
+      "duplicates": 909
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-content.xml",
+      "itemCount": 909,
+      "newItems": 0,
+      "duplicates": 909
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-content.xml",
+      "itemCount": 909,
+      "newItems": 0,
+      "duplicates": 909
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-content.xml",
+      "itemCount": 909,
+      "newItems": 0,
+      "duplicates": 909
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-content.xml",
+      "itemCount": 909,
+      "newItems": 0,
+      "duplicates": 909
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-content.xml",
+      "itemCount": 909,
+      "newItems": 0,
+      "duplicates": 909
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-content.xml",
+      "itemCount": 909,
+      "newItems": 0,
+      "duplicates": 909
+    },
+    {
+      "host": "ca.louisvuitton.com",
+      "url": "https://ca.louisvuitton.com/content/louisvuitton/sitemap/fra_CA/sitemap-content.xml",
+      "itemCount": 889,
+      "newItems": 776,
+      "duplicates": 113
+    },
+    {
+      "host": "ca.louisvuitton.com",
+      "url": "https://ca.louisvuitton.com/content/louisvuitton/sitemap/eng_CA/sitemap-content.xml",
+      "itemCount": 889,
+      "newItems": 783,
+      "duplicates": 106
+    },
+    {
+      "host": "th.louisvuitton.com",
+      "url": "https://th.louisvuitton.com/content/louisvuitton/sitemap/tha_TH/sitemap-content.xml",
+      "itemCount": 871,
+      "newItems": 775,
+      "duplicates": 96
+    },
+    {
+      "host": "id.louisvuitton.com",
+      "url": "https://id.louisvuitton.com/content/louisvuitton/sitemap/eng_ID/sitemap-content.xml",
+      "itemCount": 867,
+      "newItems": 755,
+      "duplicates": 112
+    },
+    {
+      "host": "in.louisvuitton.com",
+      "url": "https://in.louisvuitton.com/content/louisvuitton/sitemap/eng_IN/sitemap-content.xml",
+      "itemCount": 859,
+      "newItems": 767,
+      "duplicates": 92
+    },
+    {
+      "host": "vn.louisvuitton.com",
+      "url": "https://vn.louisvuitton.com/content/louisvuitton/sitemap/vie_VN/sitemap-content.xml",
+      "itemCount": 858,
+      "newItems": 782,
+      "duplicates": 76
+    },
+    {
+      "host": "la.louisvuitton.com",
+      "url": "https://la.louisvuitton.com/content/louisvuitton/sitemap/esp_MX/sitemap-content.xml",
+      "itemCount": 851,
+      "newItems": 766,
+      "duplicates": 85
+    },
+    {
+      "host": "la.louisvuitton.com",
+      "url": "https://la.louisvuitton.com/content/louisvuitton/sitemap/esp_MX/sitemap-content.xml",
+      "itemCount": 851,
+      "newItems": 0,
+      "duplicates": 851
+    },
+    {
+      "host": "id.louisvuitton.com",
+      "url": "https://id.louisvuitton.com/content/louisvuitton/sitemap/ind_ID/sitemap-content.xml",
+      "itemCount": 789,
+      "newItems": 703,
+      "duplicates": 86
+    },
+    {
+      "host": "de.louisvuitton.com",
+      "url": "https://de.louisvuitton.com/content/louisvuitton/sitemap/deu_DE/sitemap-catalog.xml",
+      "itemCount": 247,
+      "newItems": 219,
+      "duplicates": 28
+    },
+    {
+      "host": "fr.louisvuitton.com",
+      "url": "https://fr.louisvuitton.com/content/louisvuitton/sitemap/fra_FR/sitemap-catalog.xml",
+      "itemCount": 246,
+      "newItems": 223,
+      "duplicates": 23
+    },
+    {
+      "host": "it.louisvuitton.com",
+      "url": "https://it.louisvuitton.com/content/louisvuitton/sitemap/ita_IT/sitemap-catalog.xml",
+      "itemCount": 246,
+      "newItems": 218,
+      "duplicates": 28
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-catalog.xml",
+      "itemCount": 245,
+      "newItems": 219,
+      "duplicates": 26
+    },
+    {
+      "host": "es.louisvuitton.com",
+      "url": "https://es.louisvuitton.com/content/louisvuitton/sitemap/esp_ES/sitemap-catalog.xml",
+      "itemCount": 245,
+      "newItems": 211,
+      "duplicates": 34
+    },
+    {
+      "host": "uk.louisvuitton.com",
+      "url": "https://uk.louisvuitton.com/content/louisvuitton/sitemap/eng_GB/sitemap-catalog.xml",
+      "itemCount": 245,
+      "newItems": 215,
+      "duplicates": 30
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-catalog.xml",
+      "itemCount": 245,
+      "newItems": 0,
+      "duplicates": 245
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-catalog.xml",
+      "itemCount": 245,
+      "newItems": 0,
+      "duplicates": 245
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-catalog.xml",
+      "itemCount": 245,
+      "newItems": 0,
+      "duplicates": 245
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-catalog.xml",
+      "itemCount": 245,
+      "newItems": 0,
+      "duplicates": 245
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-catalog.xml",
+      "itemCount": 245,
+      "newItems": 0,
+      "duplicates": 245
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-catalog.xml",
+      "itemCount": 245,
+      "newItems": 0,
+      "duplicates": 245
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-catalog.xml",
+      "itemCount": 245,
+      "newItems": 0,
+      "duplicates": 245
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-catalog.xml",
+      "itemCount": 245,
+      "newItems": 0,
+      "duplicates": 245
+    },
+    {
+      "host": "sg.louisvuitton.com",
+      "url": "https://sg.louisvuitton.com/content/louisvuitton/sitemap/eng_SG/sitemap-catalog.xml",
+      "itemCount": 237,
+      "newItems": 210,
+      "duplicates": 27
+    },
+    {
+      "host": "th.louisvuitton.com",
+      "url": "https://th.louisvuitton.com/content/louisvuitton/sitemap/tha_TH/sitemap-catalog.xml",
+      "itemCount": 237,
+      "newItems": 201,
+      "duplicates": 36
+    },
+    {
+      "host": "au.louisvuitton.com",
+      "url": "https://au.louisvuitton.com/content/louisvuitton/sitemap/eng_AU/sitemap-catalog.xml",
+      "itemCount": 236,
+      "newItems": 220,
+      "duplicates": 16
+    },
+    {
+      "host": "id.louisvuitton.com",
+      "url": "https://id.louisvuitton.com/content/louisvuitton/sitemap/ind_ID/sitemap-catalog.xml",
+      "itemCount": 236,
+      "newItems": 194,
+      "duplicates": 42
+    },
+    {
+      "host": "id.louisvuitton.com",
+      "url": "https://id.louisvuitton.com/content/louisvuitton/sitemap/eng_ID/sitemap-catalog.xml",
+      "itemCount": 236,
+      "newItems": 213,
+      "duplicates": 23
+    },
+    {
+      "host": "jp.louisvuitton.com",
+      "url": "https://jp.louisvuitton.com/content/louisvuitton/sitemap/jpn_JP/sitemap-catalog.xml",
+      "itemCount": 234,
+      "newItems": 202,
+      "duplicates": 32
+    },
+    {
+      "host": "app.urlgeni.us",
+      "url": "https://app.urlgeni.us/sitemap.xml",
+      "itemCount": 232,
+      "newItems": 211,
+      "duplicates": 21
+    },
+    {
+      "host": "app.urlgeni.us",
+      "url": "https://app.urlgeni.us/sitemap.xml",
+      "itemCount": 232,
+      "newItems": 0,
+      "duplicates": 232
+    },
+    {
+      "host": "app.urlgeni.us",
+      "url": "https://app.urlgeni.us/sitemap.xml",
+      "itemCount": 232,
+      "newItems": 0,
+      "duplicates": 232
+    },
+    {
+      "host": "app.urlgeni.us",
+      "url": "https://app.urlgeni.us/sitemap.xml",
+      "itemCount": 232,
+      "newItems": 0,
+      "duplicates": 232
+    },
+    {
+      "host": "app.urlgeni.us",
+      "url": "https://app.urlgeni.us/sitemap.xml",
+      "itemCount": 232,
+      "newItems": 0,
+      "duplicates": 232
+    },
+    {
+      "host": "eu.louisvuitton.com",
+      "url": "https://eu.louisvuitton.com/content/louisvuitton/sitemap/eng_E1/sitemap-catalog.xml",
+      "itemCount": 230,
+      "newItems": 207,
+      "duplicates": 23
+    },
+    {
+      "host": "in.louisvuitton.com",
+      "url": "https://in.louisvuitton.com/content/louisvuitton/sitemap/eng_IN/sitemap-catalog.xml",
+      "itemCount": 230,
+      "newItems": 199,
+      "duplicates": 31
+    },
+    {
+      "host": "vn.louisvuitton.com",
+      "url": "https://vn.louisvuitton.com/content/louisvuitton/sitemap/vie_VN/sitemap-catalog.xml",
+      "itemCount": 230,
+      "newItems": 209,
+      "duplicates": 21
+    },
+    {
+      "host": "tw.louisvuitton.com",
+      "url": "https://tw.louisvuitton.com/content/louisvuitton/sitemap/zht_TW/sitemap-catalog.xml",
+      "itemCount": 229,
+      "newItems": 217,
+      "duplicates": 12
+    },
+    {
+      "host": "hk.louisvuitton.com",
+      "url": "https://hk.louisvuitton.com/content/louisvuitton/sitemap/eng_HK/sitemap-catalog.xml",
+      "itemCount": 227,
+      "newItems": 202,
+      "duplicates": 25
+    },
+    {
+      "host": "hk.louisvuitton.com",
+      "url": "https://hk.louisvuitton.com/content/louisvuitton/sitemap/zht_HK/sitemap-catalog.xml",
+      "itemCount": 227,
+      "newItems": 203,
+      "duplicates": 24
+    },
+    {
+      "host": "us.louisvuitton.com",
+      "url": "https://us.louisvuitton.com/content/louisvuitton/sitemap/eng_US/sitemap-catalog.xml",
+      "itemCount": 226,
+      "newItems": 202,
+      "duplicates": 24
+    },
+    {
+      "host": "ca.louisvuitton.com",
+      "url": "https://ca.louisvuitton.com/content/louisvuitton/sitemap/fra_CA/sitemap-catalog.xml",
+      "itemCount": 226,
+      "newItems": 187,
+      "duplicates": 39
+    },
+    {
+      "host": "ca.louisvuitton.com",
+      "url": "https://ca.louisvuitton.com/content/louisvuitton/sitemap/eng_CA/sitemap-catalog.xml",
+      "itemCount": 226,
+      "newItems": 200,
+      "duplicates": 26
+    },
+    {
+      "host": "kr.louisvuitton.com",
+      "url": "https://kr.louisvuitton.com/content/louisvuitton/sitemap/kor_KR/sitemap-catalog.xml",
+      "itemCount": 225,
+      "newItems": 197,
+      "duplicates": 28
+    },
+    {
+      "host": "la.louisvuitton.com",
+      "url": "https://la.louisvuitton.com/content/louisvuitton/sitemap/esp_MX/sitemap-catalog.xml",
+      "itemCount": 220,
+      "newItems": 195,
+      "duplicates": 25
+    },
+    {
+      "host": "la.louisvuitton.com",
+      "url": "https://la.louisvuitton.com/content/louisvuitton/sitemap/esp_MX/sitemap-catalog.xml",
+      "itemCount": 220,
+      "newItems": 0,
+      "duplicates": 220
+    },
+    {
+      "host": "br.louisvuitton.com",
+      "url": "https://br.louisvuitton.com/content/louisvuitton/sitemap/por_BR/sitemap-catalog.xml",
+      "itemCount": 217,
+      "newItems": 188,
+      "duplicates": 29
+    },
+    {
+      "host": "br.louisvuitton.com",
+      "url": "https://br.louisvuitton.com/content/louisvuitton/sitemap/por_BR/sitemap-catalog.xml",
+      "itemCount": 217,
+      "newItems": 0,
+      "duplicates": 217
+    },
+    {
+      "host": "press.louisvuitton.com",
+      "url": "https://press.louisvuitton.com/page.xml",
+      "itemCount": 28,
+      "newItems": 25,
+      "duplicates": 3
+    },
+    {
+      "host": "press.louisvuitton.com",
+      "url": "https://press.louisvuitton.com/page.xml",
+      "itemCount": 28,
+      "newItems": 0,
+      "duplicates": 28
+    },
+    {
+      "host": "press.louisvuitton.com",
+      "url": "https://press.louisvuitton.com/post-sitemap.xml",
+      "itemCount": 12,
+      "newItems": 0,
+      "duplicates": 12
+    },
+    {
+      "host": "press.louisvuitton.com",
+      "url": "https://press.louisvuitton.com/post-sitemap.xml",
+      "itemCount": 12,
+      "newItems": 0,
+      "duplicates": 12
+    },
+    {
+      "host": "press.louisvuitton.com",
+      "url": "https://press.louisvuitton.com/post.xml",
+      "itemCount": 11,
+      "newItems": 10,
+      "duplicates": 1
+    },
+    {
+      "host": "press.louisvuitton.com",
+      "url": "https://press.louisvuitton.com/post.xml",
+      "itemCount": 11,
+      "newItems": 0,
+      "duplicates": 11
+    },
+    {
+      "host": "press.louisvuitton.com",
+      "url": "https://press.louisvuitton.com/page-sitemap.xml",
+      "itemCount": 6,
+      "newItems": 0,
+      "duplicates": 6
+    },
+    {
+      "host": "press.louisvuitton.com",
+      "url": "https://press.louisvuitton.com/page-sitemap.xml",
+      "itemCount": 6,
+      "newItems": 0,
+      "duplicates": 6
+    },
+    {
+      "host": "press.louisvuitton.com",
+      "url": "https://press.louisvuitton.com/site.xml",
+      "itemCount": 1,
+      "newItems": 1,
+      "duplicates": 0
+    },
+    {
+      "host": "press.louisvuitton.com",
+      "url": "https://press.louisvuitton.com/taxonomy_category.xml",
+      "itemCount": 1,
+      "newItems": 0,
+      "duplicates": 1
+    },
+    {
+      "host": "press.louisvuitton.com",
+      "url": "https://press.louisvuitton.com/site.xml",
+      "itemCount": 1,
+      "newItems": 0,
+      "duplicates": 1
+    },
+    {
+      "host": "press.louisvuitton.com",
+      "url": "https://press.louisvuitton.com/taxonomy_category.xml",
+      "itemCount": 1,
+      "newItems": 0,
+      "duplicates": 1
+    },
+    {
+      "host": "jp.louisvuitton.com",
+      "url": "https://jp.louisvuitton.com/content/louisvuitton/sitemap/jpn_JP/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "kr.louisvuitton.com",
+      "url": "https://kr.louisvuitton.com/content/louisvuitton/sitemap/kor_KR/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "hk.louisvuitton.com",
+      "url": "https://hk.louisvuitton.com/content/louisvuitton/sitemap/eng_HK/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "hk.louisvuitton.com",
+      "url": "https://hk.louisvuitton.com/content/louisvuitton/sitemap/zht_HK/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "sg.louisvuitton.com",
+      "url": "https://sg.louisvuitton.com/content/louisvuitton/sitemap/eng_SG/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "au.louisvuitton.com",
+      "url": "https://au.louisvuitton.com/content/louisvuitton/sitemap/eng_AU/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "ca.louisvuitton.com",
+      "url": "https://ca.louisvuitton.com/content/louisvuitton/sitemap/fra_CA/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "ca.louisvuitton.com",
+      "url": "https://ca.louisvuitton.com/content/louisvuitton/sitemap/eng_CA/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "eu.louisvuitton.com",
+      "url": "https://eu.louisvuitton.com/content/louisvuitton/sitemap/eng_E1/sitemap-product.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "eu.louisvuitton.com",
+      "url": "https://eu.louisvuitton.com/content/louisvuitton/sitemap/eng_E1/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "uk.louisvuitton.com",
+      "url": "https://uk.louisvuitton.com/content/louisvuitton/sitemap/eng_GB/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-product.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-product.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "in.louisvuitton.com",
+      "url": "https://in.louisvuitton.com/content/louisvuitton/sitemap/eng_IN/sitemap-product.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "in.louisvuitton.com",
+      "url": "https://in.louisvuitton.com/content/louisvuitton/sitemap/eng_IN/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "id.louisvuitton.com",
+      "url": "https://id.louisvuitton.com/content/louisvuitton/sitemap/ind_ID/sitemap-product.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "id.louisvuitton.com",
+      "url": "https://id.louisvuitton.com/content/louisvuitton/sitemap/ind_ID/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "id.louisvuitton.com",
+      "url": "https://id.louisvuitton.com/content/louisvuitton/sitemap/eng_ID/sitemap-product.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "id.louisvuitton.com",
+      "url": "https://id.louisvuitton.com/content/louisvuitton/sitemap/eng_ID/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "th.louisvuitton.com",
+      "url": "https://th.louisvuitton.com/content/louisvuitton/sitemap/tha_TH/sitemap-product.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "th.louisvuitton.com",
+      "url": "https://th.louisvuitton.com/content/louisvuitton/sitemap/tha_TH/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "tw.louisvuitton.com",
+      "url": "https://tw.louisvuitton.com/content/louisvuitton/sitemap/zht_TW/sitemap-product.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "tw.louisvuitton.com",
+      "url": "https://tw.louisvuitton.com/content/louisvuitton/sitemap/zht_TW/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "vn.louisvuitton.com",
+      "url": "https://vn.louisvuitton.com/content/louisvuitton/sitemap/vie_VN/sitemap-product.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "vn.louisvuitton.com",
+      "url": "https://vn.louisvuitton.com/content/louisvuitton/sitemap/vie_VN/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "br.louisvuitton.com",
+      "url": "https://br.louisvuitton.com/content/louisvuitton/sitemap/por_BR/sitemap-product.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "br.louisvuitton.com",
+      "url": "https://br.louisvuitton.com/content/louisvuitton/sitemap/por_BR/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "ap.louisvuitton.com",
+      "url": "https://ap.louisvuitton.com/content/louisvuitton/sitemap/eng_SG/sitemap.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-product.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "content-linestudio-int.louisvuitton.com",
+      "url": "https://content-linestudio-int.louisvuitton.com/sitemap.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "content-linestudio-prd.louisvuitton.com",
+      "url": "https://content-linestudio-prd.louisvuitton.com/sitemap.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "content-linestudio-int.louisvuitton.com",
+      "url": "https://content-linestudio-int.louisvuitton.com/sitemap_index.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "content-linestudio-prp.louisvuitton.com",
+      "url": "https://content-linestudio-prp.louisvuitton.com/sitemap.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "content-linestudio-prd.louisvuitton.com",
+      "url": "https://content-linestudio-prd.louisvuitton.com/sitemap_index.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "content-linestudio-prp.louisvuitton.com",
+      "url": "https://content-linestudio-prp.louisvuitton.com/sitemap_index.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-product.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "press.louisvuitton.com",
+      "url": "https://press.louisvuitton.com/category-sitemap.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "press.louisvuitton.com",
+      "url": "https://press.louisvuitton.com/author-sitemap.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "la.louisvuitton.com",
+      "url": "https://la.louisvuitton.com/content/louisvuitton/sitemap/esp_MX/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "thfotadownload.louisvuitton.com",
+      "url": "https://thfotadownload.louisvuitton.com/sitemap.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "content-linestudio-int.louisvuitton.com",
+      "url": "https://content-linestudio-int.louisvuitton.com/sitemap_index.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "content-linestudio-prd.louisvuitton.com",
+      "url": "https://content-linestudio-prd.louisvuitton.com/sitemap.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "content-linestudio-prd.louisvuitton.com",
+      "url": "https://content-linestudio-prd.louisvuitton.com/sitemap_index.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "content-linestudio-int.louisvuitton.com",
+      "url": "https://content-linestudio-int.louisvuitton.com/sitemap.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "content-linestudio-prp.louisvuitton.com",
+      "url": "https://content-linestudio-prp.louisvuitton.com/sitemap.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "br.louisvuitton.com",
+      "url": "https://br.louisvuitton.com/content/louisvuitton/sitemap/por_BR/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "ap.louisvuitton.com",
+      "url": "https://ap.louisvuitton.com/content/louisvuitton/sitemap/eng_SG/sitemap.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "content-linestudio-prp.louisvuitton.com",
+      "url": "https://content-linestudio-prp.louisvuitton.com/sitemap_index.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "thfotadownload.louisvuitton.com",
+      "url": "https://thfotadownload.louisvuitton.com/sitemap.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "press.louisvuitton.com",
+      "url": "https://press.louisvuitton.com/category-sitemap.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "press.louisvuitton.com",
+      "url": "https://press.louisvuitton.com/author-sitemap.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    },
+    {
+      "host": "en.louisvuitton.com",
+      "url": "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-image.xml",
+      "itemCount": 0,
+      "newItems": 0,
+      "duplicates": 0
+    }
+  ],
+  "items": {
+    "added": 177706,
+    "processed": 220318,
+    "discovered": 151357,
+    "duplicates": 7541,
+    "duplicatesThisRun": 68961,
+    "removed": 0,
+    "purged": 177706,
+    "active": 0,
+    "total": 0
+  },
+  "capture": {
+    "pages": true,
+    "images": false
+  },
+  "runMode": "pages",
+  "bundleLabel": "pages"
+}

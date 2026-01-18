@@ -1,0 +1,1994 @@
+{
+  "https://fr.louisvuitton.com/robots.txt": {
+    "path": "cache/fr.louisvuitton.com/651ea982b208766b803ba208cc47aa37284bd33f.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T08:59:57.671Z"
+  },
+  "https://jp.louisvuitton.com/robots.txt": {
+    "path": "cache/jp.louisvuitton.com/fa7cd4369d611750305a92de26a5aff24115d3d3.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T08:59:57.703Z"
+  },
+  "https://ca.louisvuitton.com/robots.txt": {
+    "path": "cache/ca.louisvuitton.com/31d454c65e01240361c3516dc2e30f7da428d789.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T08:59:57.785Z"
+  },
+  "https://it.louisvuitton.com/robots.txt": {
+    "path": "cache/it.louisvuitton.com/fd16e4d5b76af4a38604e7acae0d0030da40bc68.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T08:59:58.001Z"
+  },
+  "https://us.louisvuitton.com/robots.txt": {
+    "path": "cache/us.louisvuitton.com/9d7143aa1905463f8a57ad3117f4d7b58712dd74.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T08:59:58.055Z"
+  },
+  "https://au.louisvuitton.com/robots.txt": {
+    "path": "cache/au.louisvuitton.com/ac9b49549682657dd2e14b7e774f233b77c93e4b.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T08:59:58.114Z"
+  },
+  "https://kr.louisvuitton.com/robots.txt": {
+    "path": "cache/kr.louisvuitton.com/5231cbf5e8fc6bc34d248aaf4eb8ab40fed82cba.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T08:59:58.120Z"
+  },
+  "https://es.louisvuitton.com/robots.txt": {
+    "path": "cache/es.louisvuitton.com/8536c40475ed11aec1d1675ecfbc6a90c1254770.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T08:59:58.328Z"
+  },
+  "https://sg.louisvuitton.com/robots.txt": {
+    "path": "cache/sg.louisvuitton.com/178df597ab2bc06ac433651aa149635d47705557.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T08:59:58.378Z"
+  },
+  "https://hk.louisvuitton.com/robots.txt": {
+    "path": "cache/hk.louisvuitton.com/1973c95758fb01232df44af41685ed906e3e8cb6.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T08:59:58.413Z"
+  },
+  "https://de.louisvuitton.com/robots.txt": {
+    "path": "cache/de.louisvuitton.com/60171d64c280528018ae1fbe81093c9f5e274b7c.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T08:59:58.445Z"
+  },
+  "https://ca.louisvuitton.com/content/louisvuitton/sitemap/fra_CA/sitemap-product.xml": {
+    "path": "cache/ca.louisvuitton.com/7001f68eeec2e7a1d53e7bf3e7daa818b2dd450e.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:06:32.531Z"
+  },
+  "https://en.louisvuitton.com/robots.txt": {
+    "path": "cache/en.louisvuitton.com/a3ceaafbe8e17b338a020aa1af1dda10cf4dba52.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T08:59:58.543Z"
+  },
+  "https://fr.louisvuitton.com/content/louisvuitton/sitemap/fra_FR/sitemap-product.xml": {
+    "path": "cache/fr.louisvuitton.com/b6d53a82951ff41b188bf7e7a1bec3718a944c13.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:43.643Z"
+  },
+  "https://it.louisvuitton.com/content/louisvuitton/sitemap/ita_IT/sitemap-product.xml": {
+    "path": "cache/it.louisvuitton.com/9e8696d58165140a41df9369b1b9c9daa5c325f5.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:48.902Z"
+  },
+  "https://es.louisvuitton.com/content/louisvuitton/sitemap/esp_ES/sitemap-product.xml": {
+    "path": "cache/es.louisvuitton.com/ed89dc0449406969e5129ff335e73892c434106f.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:45.653Z"
+  },
+  "https://us.louisvuitton.com/content/louisvuitton/sitemap/eng_US/sitemap-product.xml": {
+    "path": "cache/us.louisvuitton.com/f6e4ca6f448073dbdd9fd0cd59b59d01b3e5d8f2.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:43.348Z"
+  },
+  "https://jp.louisvuitton.com/content/louisvuitton/sitemap/jpn_JP/sitemap-product.xml": {
+    "path": "cache/jp.louisvuitton.com/e2c65ff7495ce32150fc1a07aa148d7a74ede56f.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:05:20.853Z"
+  },
+  "https://ca.louisvuitton.com/content/louisvuitton/sitemap/fra_CA/sitemap-content.xml": {
+    "path": "cache/ca.louisvuitton.com/8819f62bc9f5d0b32625ac311d2b7944e229b124.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:06:28.715Z"
+  },
+  "https://au.louisvuitton.com/content/louisvuitton/sitemap/eng_AU/sitemap-product.xml": {
+    "path": "cache/au.louisvuitton.com/f47395fdf975af998a50fd58a6c7ea2aebbf4321.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:06:25.573Z"
+  },
+  "https://hk.louisvuitton.com/content/louisvuitton/sitemap/eng_HK/sitemap-product.xml": {
+    "path": "cache/hk.louisvuitton.com/b3ed8d8966adc4664d35c2ca7829c020498398e2.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:05:58.123Z"
+  },
+  "https://kr.louisvuitton.com/content/louisvuitton/sitemap/kor_KR/sitemap-product.xml": {
+    "path": "cache/kr.louisvuitton.com/7bcf99d232784cb5908b0e6011c762e224fcb8f3.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:05:44.783Z"
+  },
+  "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-product.xml": {
+    "path": "cache/en.louisvuitton.com/bd8664c9fcd629f894d72092a4559e7f7ad050bc.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:09:59.284Z"
+  },
+  "https://es.louisvuitton.com/content/louisvuitton/sitemap/esp_ES/sitemap-content.xml": {
+    "path": "cache/es.louisvuitton.com/ee4ed33003162f673981bce0b347eded2741eb8e.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:44.249Z"
+  },
+  "https://it.louisvuitton.com/content/louisvuitton/sitemap/ita_IT/sitemap-content.xml": {
+    "path": "cache/it.louisvuitton.com/d1e8ca83a02ce0bc3efff8a55fb674c115fbcd4e.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:48.378Z"
+  },
+  "https://us.louisvuitton.com/content/louisvuitton/sitemap/eng_US/sitemap-content.xml": {
+    "path": "cache/us.louisvuitton.com/6d5baa86387dc2e8510d3bae2ef9a3731f4c5675.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:42.818Z"
+  },
+  "https://ca.louisvuitton.com/content/louisvuitton/sitemap/fra_CA/sitemap-catalog.xml": {
+    "path": "cache/ca.louisvuitton.com/131ab8747edad724fef5308be4e698c74139d2f7.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:06:31.137Z"
+  },
+  "https://jp.louisvuitton.com/content/louisvuitton/sitemap/jpn_JP/sitemap-content.xml": {
+    "path": "cache/jp.louisvuitton.com/5b4d9707e6c44d70e351fe7f7eff3aecfa908145.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:05:28.979Z"
+  },
+  "https://au.louisvuitton.com/content/louisvuitton/sitemap/eng_AU/sitemap-content.xml": {
+    "path": "cache/au.louisvuitton.com/8fc5b2d0791b16a15c65dcd75c0a624975062b77.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:06:21.940Z"
+  },
+  "https://hk.louisvuitton.com/content/louisvuitton/sitemap/eng_HK/sitemap-content.xml": {
+    "path": "cache/hk.louisvuitton.com/9e5f748f0d2d95028ae64c22ab1ff769145b1466.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:05:54.284Z"
+  },
+  "https://fr.louisvuitton.com/content/louisvuitton/sitemap/fra_FR/sitemap-content.xml": {
+    "path": "cache/fr.louisvuitton.com/269a1e38c208dbab6d17a269ecd8cd6357d6bccd.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:42.867Z"
+  },
+  "https://kr.louisvuitton.com/content/louisvuitton/sitemap/kor_KR/sitemap-content.xml": {
+    "path": "cache/kr.louisvuitton.com/d313720a6ff0d8f61fcdf04884621d7c576cae1f.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:05:39.277Z"
+  },
+  "https://sg.louisvuitton.com/content/louisvuitton/sitemap/eng_SG/sitemap-product.xml": {
+    "path": "cache/sg.louisvuitton.com/530bf07d31d98991bfa3e16c5aa714f33d517a4a.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:06:19.145Z"
+  },
+  "https://it.louisvuitton.com/content/louisvuitton/sitemap/ita_IT/sitemap-catalog.xml": {
+    "path": "cache/it.louisvuitton.com/850c26a45e467c8f269421f6ba858bfb145827c9.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:56.737Z"
+  },
+  "https://jp.louisvuitton.com/content/louisvuitton/sitemap/jpn_JP/sitemap-catalog.xml": {
+    "path": "cache/jp.louisvuitton.com/003ee9ef8fa33db25e51ec94c5f8d0be7ed1dee1.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:05:32.080Z"
+  },
+  "https://us.louisvuitton.com/content/louisvuitton/sitemap/eng_US/sitemap-catalog.xml": {
+    "path": "cache/us.louisvuitton.com/d1cbfad69ac26b3e043efed18165e3d5976ea4b5.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:42.785Z"
+  },
+  "https://hk.louisvuitton.com/content/louisvuitton/sitemap/eng_HK/sitemap-catalog.xml": {
+    "path": "cache/hk.louisvuitton.com/2cf2351734e48a5cff410b2b0a2c700203570735.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:05:54.571Z"
+  },
+  "https://au.louisvuitton.com/content/louisvuitton/sitemap/eng_AU/sitemap-catalog.xml": {
+    "path": "cache/au.louisvuitton.com/1ab6ba36ff2729010178008a537a6fc30a854f1f.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:06:21.400Z"
+  },
+  "https://fr.louisvuitton.com/content/louisvuitton/sitemap/fra_FR/sitemap-catalog.xml": {
+    "path": "cache/fr.louisvuitton.com/7247f525109e01569244ef871cf2bbb54747f9e1.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:43.089Z"
+  },
+  "https://de.louisvuitton.com/content/louisvuitton/sitemap/deu_DE/sitemap-product.xml": {
+    "path": "cache/de.louisvuitton.com/100ea266a990e3d7c5c2a5d8f8ee2098b701be08.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:44.451Z"
+  },
+  "https://kr.louisvuitton.com/content/louisvuitton/sitemap/kor_KR/sitemap-catalog.xml": {
+    "path": "cache/kr.louisvuitton.com/8e09f993a60371465271d4511fb1a3b0e1a5d8c7.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:05:43.638Z"
+  },
+  "https://es.louisvuitton.com/content/louisvuitton/sitemap/esp_ES/sitemap-catalog.xml": {
+    "path": "cache/es.louisvuitton.com/21db2dbfc893f865f1ad5302e3fd1b77583e35f6.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:44.072Z"
+  },
+  "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-content.xml": {
+    "path": "cache/en.louisvuitton.com/9794e392412d0bdf760f35e78b13948e9a0e7944.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:09:54.116Z"
+  },
+  "https://sg.louisvuitton.com/content/louisvuitton/sitemap/eng_SG/sitemap-content.xml": {
+    "path": "cache/sg.louisvuitton.com/6b8ad41fb79e4138fb405e88ffd31225952017c8.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:06:12.619Z"
+  },
+  "https://ca.louisvuitton.com/content/louisvuitton/sitemap/fra_CA/sitemap-image.xml": {
+    "path": "cache/ca.louisvuitton.com/9af8fc829d5adf3f4f381b43b4cc3c2d1bb4d5b3.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T08:59:59.390Z"
+  },
+  "https://de.louisvuitton.com/content/louisvuitton/sitemap/deu_DE/sitemap-content.xml": {
+    "path": "cache/de.louisvuitton.com/9aab666603372740aeeb6d2c428889e1108945a0.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:43.436Z"
+  },
+  "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-catalog.xml": {
+    "path": "cache/en.louisvuitton.com/ef275a8f52d7c4360d25b95add9e1de7f0036007.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:09:54.098Z"
+  },
+  "https://it.louisvuitton.com/content/louisvuitton/sitemap/ita_IT/sitemap-image.xml": {
+    "path": "cache/it.louisvuitton.com/9cb7533bfddd66dbf28d5e396a19ec77cf715251.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:05:12.063Z"
+  },
+  "https://jp.louisvuitton.com/content/louisvuitton/sitemap/jpn_JP/sitemap-image.xml": {
+    "path": "cache/jp.louisvuitton.com/72b97e1897d8d51c35afe0c297bcb71f7fe45aa9.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T08:59:59.583Z"
+  },
+  "https://sg.louisvuitton.com/content/louisvuitton/sitemap/eng_SG/sitemap-catalog.xml": {
+    "path": "cache/sg.louisvuitton.com/9a18e6bfb75a635c0fba0bb308c4faaf0adbf950.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:06:12.617Z"
+  },
+  "https://au.louisvuitton.com/content/louisvuitton/sitemap/eng_AU/sitemap-image.xml": {
+    "path": "cache/au.louisvuitton.com/1f20439bff4c2707bcb7a7c810738f04f3c1a8b4.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T08:59:59.602Z"
+  },
+  "https://de.louisvuitton.com/content/louisvuitton/sitemap/deu_DE/sitemap-catalog.xml": {
+    "path": "cache/de.louisvuitton.com/a72eb8a9c9909e7954712428627c162e5c4e99e6.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:43.298Z"
+  },
+  "https://kr.louisvuitton.com/content/louisvuitton/sitemap/kor_KR/sitemap-image.xml": {
+    "path": "cache/kr.louisvuitton.com/708bdb60836dee423cd2976885aa2d21659c94d9.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T08:59:59.767Z"
+  },
+  "https://en.louisvuitton.com/content/louisvuitton/sitemap/eng_NL/sitemap-image.xml": {
+    "path": "cache/en.louisvuitton.com/c7b3ce26d5bc28b1c5263cb6eb4a2bf39b10f3b8.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:50.854Z"
+  },
+  "https://ca.louisvuitton.com/content/louisvuitton/sitemap/eng_CA/sitemap-product.xml": {
+    "path": "cache/ca.louisvuitton.com/8d5330b5da0768680cf8df9342f0bb3d90e0c97c.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:06:43.545Z"
+  },
+  "https://us.louisvuitton.com/content/louisvuitton/sitemap/eng_US/sitemap-image.xml": {
+    "path": "cache/us.louisvuitton.com/ccedb1a9ce8d5b42532fd024219ac131bbaab69f.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:47.973Z"
+  },
+  "https://fr.louisvuitton.com/content/louisvuitton/sitemap/fra_FR/sitemap-image.xml": {
+    "path": "cache/fr.louisvuitton.com/c3c7db387ad4a2aaa19e8726268dd6031f31dc12.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:49.559Z"
+  },
+  "https://jp.louisvuitton.com/sitemap.xml": {
+    "path": "cache/jp.louisvuitton.com/30319cb50a7cb95e33a1804ef7e708ee7451a2eb.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T08:59:59.906Z"
+  },
+  "https://sg.louisvuitton.com/content/louisvuitton/sitemap/eng_SG/sitemap-image.xml": {
+    "path": "cache/sg.louisvuitton.com/377f2283141e94d46f891ac35c9d27fd014baf1c.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T08:59:59.953Z"
+  },
+  "https://kr.louisvuitton.com/sitemap.xml": {
+    "path": "cache/kr.louisvuitton.com/82cdcf5c8fa54440e026a969de2df72a90b51553.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T08:59:59.977Z"
+  },
+  "https://au.louisvuitton.com/sitemap.xml": {
+    "path": "cache/au.louisvuitton.com/9f3e878cf21647d3a2664e64d349378101f7539b.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T08:59:59.993Z"
+  },
+  "https://it.louisvuitton.com/sitemap.xml": {
+    "path": "cache/it.louisvuitton.com/1fc2d211cb83a3915b52badfaed3438a21d637e6.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T08:59:59.994Z"
+  },
+  "https://es.louisvuitton.com/content/louisvuitton/sitemap/esp_ES/sitemap-image.xml": {
+    "path": "cache/es.louisvuitton.com/ffe94f0981ac9b3a5c0757cd7dfc9accad7d6c0b.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:54.155Z"
+  },
+  "https://sg.louisvuitton.com/sitemap.xml": {
+    "path": "cache/sg.louisvuitton.com/2d0421b53d0bac982725bf472b7c4830c9f3257e.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.015Z"
+  },
+  "https://us.louisvuitton.com/sitemap.xml": {
+    "path": "cache/us.louisvuitton.com/c8432b4aa687eeba6c341ac5144ff71bd22d1b67.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.051Z"
+  },
+  "https://es.louisvuitton.com/sitemap.xml": {
+    "path": "cache/es.louisvuitton.com/9c04f3db7166199f773a65489e34026afa0c6d71.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.051Z"
+  },
+  "https://ca.louisvuitton.com/content/louisvuitton/sitemap/eng_CA/sitemap-content.xml": {
+    "path": "cache/ca.louisvuitton.com/4e8fd9c5112008908aa4ec29fa0d05f120f64a8f.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:06:40.099Z"
+  },
+  "https://hk.louisvuitton.com/content/louisvuitton/sitemap/eng_HK/sitemap-image.xml": {
+    "path": "cache/hk.louisvuitton.com/b12be6991c08769f28181932cb0c576cff5cafa0.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:00.090Z"
+  },
+  "https://fr.louisvuitton.com/sitemap.xml": {
+    "path": "cache/fr.louisvuitton.com/f3b563f7c6248a67a831856ebc6103ac9dc84111.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.093Z"
+  },
+  "https://jp.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/jp.louisvuitton.com/48ad140a1df8504dcdc89c7401d5ebd58764bd17.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.109Z"
+  },
+  "https://de.louisvuitton.com/content/louisvuitton/sitemap/deu_DE/sitemap-image.xml": {
+    "path": "cache/de.louisvuitton.com/b22709e6130ba5b141592e17997c46737eb875cf.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:04:51.950Z"
+  },
+  "https://kr.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/kr.louisvuitton.com/87abb62e559327cf6f2ce22dfda6e6ef8bb13b43.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.169Z"
+  },
+  "https://de.louisvuitton.com/sitemap.xml": {
+    "path": "cache/de.louisvuitton.com/40a87d105914438feb9997041ff27a20e6308def.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.258Z"
+  },
+  "https://ca.louisvuitton.com/content/louisvuitton/sitemap/eng_CA/sitemap-catalog.xml": {
+    "path": "cache/ca.louisvuitton.com/f50547abc5bba9933bf40bb1feec947d42d307d0.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:06:40.480Z"
+  },
+  "https://it.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/it.louisvuitton.com/0ff27763bc0856a217c8db4b111714922c0cb23c.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.277Z"
+  },
+  "https://sg.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/sg.louisvuitton.com/8cf8c49a6fc213c83abf713e7c3e7a950a3d9007.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.285Z"
+  },
+  "https://de.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/de.louisvuitton.com/c1de4761c3b91d031d030c417a2ce016aad7746d.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.311Z"
+  },
+  "https://au.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/au.louisvuitton.com/b52358fd68c3aa64bfac8b769ced32ee997f339a.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.311Z"
+  },
+  "https://hk.louisvuitton.com/content/louisvuitton/sitemap/zht_HK/sitemap-product.xml": {
+    "path": "cache/hk.louisvuitton.com/416d32eec564d1792522ed4d044d178007a665bb.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:06:12.628Z"
+  },
+  "https://en.louisvuitton.com/sitemap.xml": {
+    "path": "cache/en.louisvuitton.com/8bc31a1beb3d7faaa7545984e19a64b802f7d804.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.353Z"
+  },
+  "https://es.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/es.louisvuitton.com/98c9a4a9948c302df9107c5fe382fd844dda1a13.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.382Z"
+  },
+  "https://en.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/en.louisvuitton.com/3a9b102c91a525914e1a5c51d5d8b1785b7e17b0.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.398Z"
+  },
+  "https://eu.louisvuitton.com/robots.txt": {
+    "path": "cache/eu.louisvuitton.com/6146bdaac695eaf9fe1d28ddc243501793b7a17b.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.402Z"
+  },
+  "https://us.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/us.louisvuitton.com/095dafc1111beeeb71ac9b5b67ed57c3bb3a4edf.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.508Z"
+  },
+  "https://fr.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/fr.louisvuitton.com/c848b122d65a59d3c181478c86f6f3944450d9e6.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.533Z"
+  },
+  "https://hk.louisvuitton.com/content/louisvuitton/sitemap/zht_HK/sitemap-content.xml": {
+    "path": "cache/hk.louisvuitton.com/164f4ef05461b7ca366432d359b0be9a0591a6d6.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:06:05.509Z"
+  },
+  "https://fi.louisvuitton.com/robots.txt": {
+    "path": "cache/fi.louisvuitton.com/020c34a86ae1bbef0425e6a20d24891a57eced81.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.538Z"
+  },
+  "https://ie.louisvuitton.com/robots.txt": {
+    "path": "cache/ie.louisvuitton.com/5380216fdbb6db70f9c486a99984cc4f8eead766.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.636Z"
+  },
+  "https://ca.louisvuitton.com/content/louisvuitton/sitemap/eng_CA/sitemap-image.xml": {
+    "path": "cache/ca.louisvuitton.com/cc3f0d5c561354818cbf4c3ead8e1f56b5f947ea.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:00.636Z"
+  },
+  "https://in.louisvuitton.com/robots.txt": {
+    "path": "cache/in.louisvuitton.com/8187da0eddecddacaef6ecc2085d0447225ef6b2.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.640Z"
+  },
+  "https://eu.louisvuitton.com/content/louisvuitton/sitemap/eng_E1/sitemap-product.xml": {
+    "path": "cache/eu.louisvuitton.com/57d583b1b314d36ead8cc98bf11b028e7da349b4.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:00.690Z"
+  },
+  "https://ca.louisvuitton.com/sitemap.xml": {
+    "path": "cache/ca.louisvuitton.com/5601b553681af31f44be3dbb1f1d33ac870e59f3.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.695Z"
+  },
+  "https://tw.louisvuitton.com/robots.txt": {
+    "path": "cache/tw.louisvuitton.com/ae3bd5d7f61fb37c316c9de8f8e2b2233c2cb96e.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.713Z"
+  },
+  "https://ca.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/ca.louisvuitton.com/dd1209c305813b920647747fd94ed2c3c43e874f.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.750Z"
+  },
+  "https://hk.louisvuitton.com/content/louisvuitton/sitemap/zht_HK/sitemap-catalog.xml": {
+    "path": "cache/hk.louisvuitton.com/bbfa843369f05310acdd679dcc9e89d47f0b5400.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:06:04.728Z"
+  },
+  "https://th.louisvuitton.com/robots.txt": {
+    "path": "cache/th.louisvuitton.com/fafae9649d74564637b7230ec3a9bc56bed0e434.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.811Z"
+  },
+  "https://uk.louisvuitton.com/robots.txt": {
+    "path": "cache/uk.louisvuitton.com/1575e216ca61b309b48db2419f0e268f926cf317.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.814Z"
+  },
+  "https://id.louisvuitton.com/robots.txt": {
+    "path": "cache/id.louisvuitton.com/377dfc56e91f218e44a90ca9dc3e8595fb40aa79.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:00.861Z"
+  },
+  "https://br.louisvuitton.com/robots.txt": {
+    "path": "cache/br.louisvuitton.com/c5d715b7d1d066e0f20afc668b784f2ab8ff412a.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:03:58.004Z"
+  },
+  "https://eu.louisvuitton.com/content/louisvuitton/sitemap/eng_E1/sitemap-content.xml": {
+    "path": "cache/eu.louisvuitton.com/1fce4161fddc6f28fe6c69c380f0ba7cfc7752c4.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:06:52.331Z"
+  },
+  "https://in.louisvuitton.com/content/louisvuitton/sitemap/eng_IN/sitemap-product.xml": {
+    "path": "cache/in.louisvuitton.com/777998781d3d4cba2b5d0c3de61ee017c649f365.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:00.978Z"
+  },
+  "https://vn.louisvuitton.com/robots.txt": {
+    "path": "cache/vn.louisvuitton.com/f5e61318cb1aeccb5fb552c3d23364eac18ca288.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:01.055Z"
+  },
+  "https://eu.louisvuitton.com/content/louisvuitton/sitemap/eng_E1/sitemap-catalog.xml": {
+    "path": "cache/eu.louisvuitton.com/a4493a4048c4daa39130dba08eb30e5176041743.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:06:58.031Z"
+  },
+  "https://tw.louisvuitton.com/content/louisvuitton/sitemap/zht_TW/sitemap-product.xml": {
+    "path": "cache/tw.louisvuitton.com/b278383df9c3b3aa54fe545ccbdd80e163a2eb0e.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:01.110Z"
+  },
+  "https://th.louisvuitton.com/content/louisvuitton/sitemap/tha_TH/sitemap-product.xml": {
+    "path": "cache/th.louisvuitton.com/652d2d494be76367f6028f8a2b7b4322c617be36.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:01.120Z"
+  },
+  "https://in.louisvuitton.com/content/louisvuitton/sitemap/eng_IN/sitemap-content.xml": {
+    "path": "cache/in.louisvuitton.com/a50903380ed05ec1b1d3e7f632e140b80ffca0b8.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:07:56.754Z"
+  },
+  "https://br.louisvuitton.com/content/louisvuitton/sitemap/por_BR/sitemap-product.xml": {
+    "path": "cache/br.louisvuitton.com/dc80d604a9e6ef88de0f086bfef2f9eec3378e21.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:09:40.380Z"
+  },
+  "https://th.louisvuitton.com/content/louisvuitton/sitemap/tha_TH/sitemap-content.xml": {
+    "path": "cache/th.louisvuitton.com/43cec3a9fe09323ec455e57cfdf9372658f93eed.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:08:37.977Z"
+  },
+  "https://tw.louisvuitton.com/content/louisvuitton/sitemap/zht_TW/sitemap-content.xml": {
+    "path": "cache/tw.louisvuitton.com/b63cbaba995d86bd7c9e605e49abf83b66a450dd.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:08:48.156Z"
+  },
+  "https://eu.louisvuitton.com/content/louisvuitton/sitemap/eng_E1/sitemap-image.xml": {
+    "path": "cache/eu.louisvuitton.com/6248e8656bb24d1e9be7d332ecb28fea16315a0a.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:01.370Z"
+  },
+  "https://hk.louisvuitton.com/content/louisvuitton/sitemap/zht_HK/sitemap-image.xml": {
+    "path": "cache/hk.louisvuitton.com/5e7bc7c9e5084a9890def8895584d48e1933694d.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:01.386Z"
+  },
+  "https://in.louisvuitton.com/content/louisvuitton/sitemap/eng_IN/sitemap-catalog.xml": {
+    "path": "cache/in.louisvuitton.com/dd76f435fdccb4ad059e828195b33d00de7eb802.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:07:53.596Z"
+  },
+  "https://eu.louisvuitton.com/sitemap.xml": {
+    "path": "cache/eu.louisvuitton.com/ebc420b780b3079a270c1fe843cc2256226af54e.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:01.427Z"
+  },
+  "https://hk.louisvuitton.com/sitemap.xml": {
+    "path": "cache/hk.louisvuitton.com/4ab6d3565a861d0b5113d3c1e16f5eab9ba44c30.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:01.436Z"
+  },
+  "https://br.louisvuitton.com/content/louisvuitton/sitemap/por_BR/sitemap-content.xml": {
+    "path": "cache/br.louisvuitton.com/b03ad04e119f158e7d5da22e4d068dcc490dcdf4.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:09:39.941Z"
+  },
+  "https://eu.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/eu.louisvuitton.com/823696f3c86fe2977d621b2372075438777c0896.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:01.486Z"
+  },
+  "https://hk.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/hk.louisvuitton.com/4cf90bc866784ee632ccfd38d91cb62639ed28bb.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:01.495Z"
+  },
+  "https://uk.louisvuitton.com/content/louisvuitton/sitemap/eng_GB/sitemap-product.xml": {
+    "path": "cache/uk.louisvuitton.com/a348bef21bda7c94c72824388fb43e67de1a4783.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:07:18.934Z"
+  },
+  "https://th.louisvuitton.com/content/louisvuitton/sitemap/tha_TH/sitemap-catalog.xml": {
+    "path": "cache/th.louisvuitton.com/615d0d4eb8285e0e9c84ede71cc0071f500112ab.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:08:38.555Z"
+  },
+  "https://tw.louisvuitton.com/content/louisvuitton/sitemap/zht_TW/sitemap-catalog.xml": {
+    "path": "cache/tw.louisvuitton.com/99a93a7381cd6021fc49c16bff129d59ade4f254.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:08:49.328Z"
+  },
+  "https://id.louisvuitton.com/content/louisvuitton/sitemap/ind_ID/sitemap-product.xml": {
+    "path": "cache/id.louisvuitton.com/8b9e748eedf46744326458dd765e93bcdeaca09d.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:01.534Z"
+  },
+  "https://fi.louisvuitton.com/sitemap.xml": {
+    "path": "cache/fi.louisvuitton.com/4153ee779e448bd197a0c3aeaa84c2b7df111c71.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:01.659Z"
+  },
+  "https://br.louisvuitton.com/content/louisvuitton/sitemap/por_BR/sitemap-catalog.xml": {
+    "path": "cache/br.louisvuitton.com/5342640a693e54a14d94c5b365e3f2722ddf32de.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:09:39.452Z"
+  },
+  "https://uk.louisvuitton.com/content/louisvuitton/sitemap/eng_GB/sitemap-content.xml": {
+    "path": "cache/uk.louisvuitton.com/bdc0dc17c248152a1f38adae36d42dcbe014ac95.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:07:07.434Z"
+  },
+  "https://in.louisvuitton.com/content/louisvuitton/sitemap/eng_IN/sitemap-image.xml": {
+    "path": "cache/in.louisvuitton.com/ec42e3e2fd207cda637632833a3259af98b816d3.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:01.730Z"
+  },
+  "https://vn.louisvuitton.com/content/louisvuitton/sitemap/vie_VN/sitemap-product.xml": {
+    "path": "cache/vn.louisvuitton.com/fbf51c4cc90332754c1be39d7bd2d1cbf931776f.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:01.735Z"
+  },
+  "https://id.louisvuitton.com/content/louisvuitton/sitemap/ind_ID/sitemap-content.xml": {
+    "path": "cache/id.louisvuitton.com/09ebed23bc57980d91bbd12c86ddb01a1f578828.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:08:08.529Z"
+  },
+  "https://in.louisvuitton.com/sitemap.xml": {
+    "path": "cache/in.louisvuitton.com/77ac0e2977883a2a5fddc6cce356b9cbdad9dc19.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:01.791Z"
+  },
+  "https://tw.louisvuitton.com/content/louisvuitton/sitemap/zht_TW/sitemap-image.xml": {
+    "path": "cache/tw.louisvuitton.com/eff1fa86d3832cf64c335244dbbe9e33ccefe6bb.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:01.816Z"
+  },
+  "https://fi.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/fi.louisvuitton.com/1b4f4a97cda1a2662667b8e1a819408b66c5deae.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:01.819Z"
+  },
+  "https://ap.louisvuitton.com/robots.txt": {
+    "path": "cache/ap.louisvuitton.com/e3c9e51188d182101fb253453f889e94ba7ac5b4.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:03:58.272Z"
+  },
+  "https://th.louisvuitton.com/content/louisvuitton/sitemap/tha_TH/sitemap-image.xml": {
+    "path": "cache/th.louisvuitton.com/1d0fed5513940dbd4254fd7de6eac65397a21315.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:01.846Z"
+  },
+  "https://in.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/in.louisvuitton.com/4984d097da649ea15bf89d3e6dad4d1684657892.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:01.852Z"
+  },
+  "https://tw.louisvuitton.com/sitemap.xml": {
+    "path": "cache/tw.louisvuitton.com/c5945a542d76ffe45fee26f551659b19ca94f3ef.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:01.867Z"
+  },
+  "https://uk.louisvuitton.com/content/louisvuitton/sitemap/eng_GB/sitemap-catalog.xml": {
+    "path": "cache/uk.louisvuitton.com/b6763949d0519e359b3895c8100f6dcf06ebac1f.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:07:10.397Z"
+  },
+  "https://th.louisvuitton.com/sitemap.xml": {
+    "path": "cache/th.louisvuitton.com/dda699853773456c66994b079dae791e343d7404.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:01.901Z"
+  },
+  "https://tw.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/tw.louisvuitton.com/e85044d1a9f8dd0a1299e5089fb40b862409863b.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:01.918Z"
+  },
+  "https://vn.louisvuitton.com/content/louisvuitton/sitemap/vie_VN/sitemap-content.xml": {
+    "path": "cache/vn.louisvuitton.com/a7c990123c737479ef12d5015d6de390db4de55f.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:08:56.083Z"
+  },
+  "https://id.louisvuitton.com/content/louisvuitton/sitemap/ind_ID/sitemap-catalog.xml": {
+    "path": "cache/id.louisvuitton.com/4cd9d5daf81b57b46310bddd6290880e0f312b72.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:08:08.535Z"
+  },
+  "https://br.louisvuitton.com/content/louisvuitton/sitemap/por_BR/sitemap-image.xml": {
+    "path": "cache/br.louisvuitton.com/4059564dbea587906787f7d4b1351e13e94ac3c5.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:03:58.959Z"
+  },
+  "https://th.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/th.louisvuitton.com/04ad40b8c3c5f6dddb4a4efd2e81ff54a3c01701.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:02.163Z"
+  },
+  "https://uk.louisvuitton.com/content/louisvuitton/sitemap/eng_GB/sitemap-image.xml": {
+    "path": "cache/uk.louisvuitton.com/9a6e4da4a8ac1d6bc60e72b6ba7b274c8fd6f4ea.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:02.206Z"
+  },
+  "https://br.louisvuitton.com/sitemap.xml": {
+    "path": "cache/br.louisvuitton.com/d55119bcaa48b2aafde4b6b30b082c9461753318.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:03:59.047Z"
+  },
+  "https://at.louisvuitton.com/robots.txt": {
+    "path": "cache/at.louisvuitton.com/10522cdb50620d5035fd480903c900f066e6478c.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:03:58.456Z"
+  },
+  "https://uk.louisvuitton.com/sitemap.xml": {
+    "path": "cache/uk.louisvuitton.com/a5a2303f5b78d3b0d9720412af9ec2120fcc6735.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:02.256Z"
+  },
+  "https://ie.louisvuitton.com/sitemap.xml": {
+    "path": "cache/ie.louisvuitton.com/6a472868900c38a0c8ef78e51b047c8dfb77dcb6.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:02.278Z"
+  },
+  "https://uk.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/uk.louisvuitton.com/13b0243f2616bcd8f94a2b435174ca7e3652f51c.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:02.305Z"
+  },
+  "https://ap.louisvuitton.com/content/louisvuitton/sitemap/eng_SG/sitemap.xml": {
+    "path": "cache/ap.louisvuitton.com/0555153212305ac8f86080f0d65e0fcc1a3c4761.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:03:58.533Z"
+  },
+  "https://vn.louisvuitton.com/content/louisvuitton/sitemap/vie_VN/sitemap-catalog.xml": {
+    "path": "cache/vn.louisvuitton.com/f29b0ab9fc62bd0ff1fdf380c5b4311bf6d70696.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:08:56.738Z"
+  },
+  "https://br.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/br.louisvuitton.com/fa3874b6b480c4db0ca6b690d702a3ca3dbd3443.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:03:59.107Z"
+  },
+  "https://ap.louisvuitton.com/sitemap.xml": {
+    "path": "cache/ap.louisvuitton.com/04e3924c730ef04a63d3ac909f44ec38130e9a79.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:03:58.582Z"
+  },
+  "https://ap-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/ap-ppt.louisvuitton.com/c9f5411113556617d1c6755cdb045954fc43eccd.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:02.419Z"
+  },
+  "https://ap.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/ap.louisvuitton.com/4c83cf0d8fbc12a05065d0785b2ab29fc27bb496.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:03:58.630Z"
+  },
+  "https://ap-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/ap-ppt.louisvuitton.com/885014f0154cb7573e5ee49f42c1afa10be8dd38.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:02.472Z"
+  },
+  "https://ie.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/ie.louisvuitton.com/8d1c90615b9f51b8f13239bf118e35be73241f33.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:02.517Z"
+  },
+  "https://id.louisvuitton.com/content/louisvuitton/sitemap/ind_ID/sitemap-image.xml": {
+    "path": "cache/id.louisvuitton.com/7b0708dd7119bc3eac2d9a65f19cf8b96f6e278f.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:02.549Z"
+  },
+  "https://au-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/au-ppt.louisvuitton.com/f96682b827e8256dd12be5b2d3b3dfb18820874e.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:02.635Z"
+  },
+  "https://vn.louisvuitton.com/content/louisvuitton/sitemap/vie_VN/sitemap-image.xml": {
+    "path": "cache/vn.louisvuitton.com/8dc361f035fc282ad8281ea08b67c70a01543fe3.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:02.636Z"
+  },
+  "https://be.louisvuitton.com/robots.txt": {
+    "path": "cache/be.louisvuitton.com/9ee6a289b1cd010466211a99c87b47d470274bb2.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:03:58.846Z"
+  },
+  "https://au-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/au-ppt.louisvuitton.com/9331abbf350e5939641f5a4b159585c8f4e125d4.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:02.694Z"
+  },
+  "https://vn.louisvuitton.com/sitemap.xml": {
+    "path": "cache/vn.louisvuitton.com/e52e0cefb9433c0a29f102ca1059a2e85fe2c2e3.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:02.706Z"
+  },
+  "https://id.louisvuitton.com/content/louisvuitton/sitemap/eng_ID/sitemap-product.xml": {
+    "path": "cache/id.louisvuitton.com/360318b39ba2dd4d584dc399227107fbd0273a17.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:02.751Z"
+  },
+  "https://vn.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/vn.louisvuitton.com/b851a242c0d75a86dbf60153a66c007cd2994348.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:02.793Z"
+  },
+  "https://br-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/br-ppt.louisvuitton.com/59939426424695883182818be295f903354b8cd7.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:02.896Z"
+  },
+  "https://br-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/br-ppt.louisvuitton.com/23720a210709e11fa5fc4077d351a98f522974b0.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:02.950Z"
+  },
+  "https://id.louisvuitton.com/content/louisvuitton/sitemap/eng_ID/sitemap-content.xml": {
+    "path": "cache/id.louisvuitton.com/82a34dfaae1e4d293d19d7da56a74908c9f7284c.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:08:24.253Z"
+  },
+  "https://ca-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/ca-ppt.louisvuitton.com/51c4f5613f9494b05e012f0032e4b6c6fe5a7755.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:02.987Z"
+  },
+  "https://br-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/br-i3f.louisvuitton.com/837b1866bbdd8fc3f3cee0359d42d93441e08df7.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:02.992Z"
+  },
+  "https://ca-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/ca-i3f.louisvuitton.com/7496c9d887255be7d3f0f31fc1415f94ca9c608d.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:03.043Z"
+  },
+  "https://au-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/au-i3f.louisvuitton.com/5713cb9e1ae4322476c0268647c42985c865f2b4.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:03.044Z"
+  },
+  "https://ca-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/ca-ppt.louisvuitton.com/3dd335118eeded752ea83f818a38b656ffdc974e.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:03.046Z"
+  },
+  "https://br-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/br-i3f.louisvuitton.com/b8f0e02224166c27c3e40a72e047adf1306f8579.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:03.052Z"
+  },
+  "https://au-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/au-i3f.louisvuitton.com/ccc678760e99b8e447bb7e6348406a043f9874e6.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:03.101Z"
+  },
+  "https://ca-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/ca-i3f.louisvuitton.com/ee5ed116548969ad0cdd74f91c176c40968fe742.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:03.108Z"
+  },
+  "https://id.louisvuitton.com/content/louisvuitton/sitemap/eng_ID/sitemap-catalog.xml": {
+    "path": "cache/id.louisvuitton.com/0948127cd02a5c63e951b3660cdf891ea40d7759.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:08:27.760Z"
+  },
+  "https://at.louisvuitton.com/sitemap.xml": {
+    "path": "cache/at.louisvuitton.com/9817e73bdff92c6a8a50ad0cd8c80ef81904f6d9.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:03:59.514Z"
+  },
+  "https://id.louisvuitton.com/content/louisvuitton/sitemap/eng_ID/sitemap-image.xml": {
+    "path": "cache/id.louisvuitton.com/43d3815f1d5a00bfb61788c7a6551369c423044e.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:00:03.466Z"
+  },
+  "https://id.louisvuitton.com/sitemap.xml": {
+    "path": "cache/id.louisvuitton.com/d57e437c4e7ca4becac034c096c3db70d63b6129.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:03.537Z"
+  },
+  "https://id.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/id.louisvuitton.com/23a4b173a1fa8a5d6782cbd4410f1217c2794320.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:00:03.613Z"
+  },
+  "https://at.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/at.louisvuitton.com/a8b62e68e3e238788ee76e0d71c282b76e266d11.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:03:59.697Z"
+  },
+  "https://de-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/de-i3f.louisvuitton.com/4a44fc71a8816f7d82318775262138509e6de8cd.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:03.933Z"
+  },
+  "https://be.louisvuitton.com/sitemap.xml": {
+    "path": "cache/be.louisvuitton.com/5fa31893278b9de8d2095edb8326536753fdeab7.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:03:59.907Z"
+  },
+  "https://de-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/de-i3f.louisvuitton.com/5785cc0bcf236f30a767d8deadb46c878b22254d.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:03.995Z"
+  },
+  "https://de-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/de-ppt.louisvuitton.com/67da4b966f4eb4943948b393e434bae5a52c14ec.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:04.035Z"
+  },
+  "https://de-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/de-ppt.louisvuitton.com/fae0d8d9770d39da29eb17f8382040db73e6d264.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:04.084Z"
+  },
+  "https://be.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/be.louisvuitton.com/54dca81dd6701d38f5d63b816d5c514e3e6cf4f6.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:04:00.063Z"
+  },
+  "https://en-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/en-i3f.louisvuitton.com/d3af3e24656b9f25b4bf53eb0970aa69b69b323c.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:04.449Z"
+  },
+  "https://en-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/en-ppt.louisvuitton.com/367a8ed32ad11de83a7cd045516384d73b01158d.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:04.484Z"
+  },
+  "https://en-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/en-i3f.louisvuitton.com/bd7d1afedd68dbfed8ad2397e3798dbe61579ffd.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:04.503Z"
+  },
+  "https://en-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/en-ppt.louisvuitton.com/f9b6c3012196c1af14d3f53cdb2494fb6a33f7d6.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:04.542Z"
+  },
+  "https://es-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/es-i3f.louisvuitton.com/78210272fec0784b334cf18988844a28edc9ee25.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:04.904Z"
+  },
+  "https://es-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/es-i3f.louisvuitton.com/444045445df16aaefb2364ee8dd351e62e9bfcfb.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:04.959Z"
+  },
+  "https://es-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/es-ppt.louisvuitton.com/abab48a5d8929772cd7c3f930dafe95771d8bd0b.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:05.306Z"
+  },
+  "https://es-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/es-ppt.louisvuitton.com/c2c16508a47e5d151a7de6e9ae439db2da3ec733.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:05.359Z"
+  },
+  "https://eu-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/eu-i3f.louisvuitton.com/34bf6227f4bb250a599667501f3801ff65a41563.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:05.713Z"
+  },
+  "https://eu-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/eu-i3f.louisvuitton.com/3adf964c578e01ae0c9cc3ff440cbb1a662ecd35.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:05.782Z"
+  },
+  "https://eu-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/eu-ppt.louisvuitton.com/35426738cfae71ada3f1f34e4f4ec57c50f9c950.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:06.156Z"
+  },
+  "https://eu-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/eu-ppt.louisvuitton.com/a410db91c04bdd303f4b3ee5bb6b563582a3561e.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:06.226Z"
+  },
+  "https://fr-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/fr-i3f.louisvuitton.com/33ae6e3c6ddca3acf028d92808961442371c676d.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:06.713Z"
+  },
+  "https://fr-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/fr-i3f.louisvuitton.com/ac0f6917dcc8c7619c8dccad9457f0cc83359fb1.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:06.812Z"
+  },
+  "https://fr-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/fr-ppt.louisvuitton.com/68317e7d40d21ce4ba71d8ad8595f0b9592e57ee.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:07.216Z"
+  },
+  "https://fr-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/fr-ppt.louisvuitton.com/8c09b0d8400bd0ad5c72deef71a71e120d57519b.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:07.266Z"
+  },
+  "https://happyholidays.louisvuitton.com/robots.txt": {
+    "path": "cache/happyholidays.louisvuitton.com/ab6064db9be57708f793b70a8870b669b9f398d1.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:03:59.748Z"
+  },
+  "https://app.urlgeni.us/sitemap.xml": {
+    "path": "cache/app.urlgeni.us/e324b1c2b0540cf3877c15b821c25ac995179d02.xml",
+    "status": "200",
+    "contentType": "application/xml",
+    "fetchedAt": "2026-01-08T09:10:00.060Z"
+  },
+  "https://happyholidays.louisvuitton.com/sitemap.xml": {
+    "path": "cache/happyholidays.louisvuitton.com/79c5fed770479388b0ce959534b1d5c3064c93e3.html",
+    "status": "404",
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-01-08T09:04:01.083Z"
+  },
+  "https://happyholidays.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/happyholidays.louisvuitton.com/c09d4c7fc3cc903c3f852ea14192fd7b82921884.html",
+    "status": "404",
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-01-08T09:04:01.382Z"
+  },
+  "https://hk-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/hk-i3f.louisvuitton.com/1dfae1ec97ab3cd1206e852906c93d0bd93b744a.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:08.961Z"
+  },
+  "https://hk-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/hk-i3f.louisvuitton.com/49c8f11d8cbeae641a0f08e11fa6c980d7bac5e6.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:09.028Z"
+  },
+  "https://hk-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/hk-ppt.louisvuitton.com/addf28d36ad281c8d9dea860e9d571561af14ea5.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:09.349Z"
+  },
+  "https://hk-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/hk-ppt.louisvuitton.com/26e2f2a2c4f6b22e4e7441b44ab0ceed14f3306e.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:09.403Z"
+  },
+  "https://content-linestudio-int.louisvuitton.com/sitemap.xml": {
+    "path": "cache/content-linestudio-int.louisvuitton.com/5944fadc2279fe92f9833a757db799269c9eb393.xml",
+    "status": "400",
+    "contentType": "application/xml",
+    "fetchedAt": "2026-01-08T09:09:44.622Z"
+  },
+  "https://content-linestudio-prd.louisvuitton.com/sitemap.xml": {
+    "path": "cache/content-linestudio-prd.louisvuitton.com/cdfb543a3f7bf0c1597ade27f460e07d5843cc55.xml",
+    "status": "400",
+    "contentType": "application/xml",
+    "fetchedAt": "2026-01-08T09:09:44.621Z"
+  },
+  "https://hwperso-prp.louisvuitton.com/sitemap.xml": {
+    "path": "cache/hwperso-prp.louisvuitton.com/48745c524bd427d11f8f7ae005b68674b0893ad7.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:11.068Z"
+  },
+  "https://hwperso-prp.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/hwperso-prp.louisvuitton.com/37534cb0e141343ad6d70cee6d89800be35e77c9.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:11.149Z"
+  },
+  "https://id-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/id-ppt.louisvuitton.com/13feac9f0849b586ea388c729249ea6e81edb6e9.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:11.567Z"
+  },
+  "https://id-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/id-ppt.louisvuitton.com/2e420ea6e5d9ade59f2680aaac52918241fd9b59.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:11.629Z"
+  },
+  "https://content-linestudio-int.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/content-linestudio-int.louisvuitton.com/5f33f95799d52decf313700c02628ba9cdd82376.xml",
+    "status": "400",
+    "contentType": "application/xml",
+    "fetchedAt": "2026-01-08T09:09:44.620Z"
+  },
+  "https://content-linestudio-prd.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/content-linestudio-prd.louisvuitton.com/d6ec74f5b795f6e5b9388ce629c69c20883d54a4.xml",
+    "status": "400",
+    "contentType": "application/xml",
+    "fetchedAt": "2026-01-08T09:09:44.622Z"
+  },
+  "https://content-linestudio-prp.louisvuitton.com/robots.txt": {
+    "path": "cache/content-linestudio-prp.louisvuitton.com/68e05aececff70dc858a2b63b29337f041485209.xml",
+    "status": "400",
+    "contentType": "application/xml",
+    "fetchedAt": "2026-01-08T09:04:00.441Z"
+  },
+  "https://in-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/in-ppt.louisvuitton.com/509bc94023c97db1ec47200824e973db4ba48b8b.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:12.204Z"
+  },
+  "https://in-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/in-ppt.louisvuitton.com/88900710f4660334cbccfebeabd9b5e24047edee.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:12.255Z"
+  },
+  "https://content-linestudio-prp.louisvuitton.com/sitemap.xml": {
+    "path": "cache/content-linestudio-prp.louisvuitton.com/d2ad35a7e58ff1b7d8626bd69dde0372395cbc25.xml",
+    "status": "400",
+    "contentType": "application/xml",
+    "fetchedAt": "2026-01-08T09:09:47.786Z"
+  },
+  "https://int.as-api.louisvuitton.com/robots.txt": {
+    "path": "cache/int.as-api.louisvuitton.com/edb46167af14c3b3ce4d8017876aa9a513fb22d7.html",
+    "status": "404",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:13.436Z"
+  },
+  "https://int.as-api.louisvuitton.com/sitemap.xml": {
+    "path": "cache/int.as-api.louisvuitton.com/6b605d88e9da2c221c85c7395b3ac75d8f5ed33e.html",
+    "status": "404",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:13.692Z"
+  },
+  "https://int.as-api.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/int.as-api.louisvuitton.com/8fed85b78083b21f0186a0138b71da06055875ae.html",
+    "status": "404",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:13.932Z"
+  },
+  "https://content-linestudio-prp.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/content-linestudio-prp.louisvuitton.com/3a8300c9a3272ebaacdd672275d8512cb872ad04.xml",
+    "status": "400",
+    "contentType": "application/xml",
+    "fetchedAt": "2026-01-08T09:09:49.464Z"
+  },
+  "https://it-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/it-i3f.louisvuitton.com/1d626b8b29adea8f8df4a881eda39a21eddf7b23.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:49.386Z"
+  },
+  "https://it-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/it-i3f.louisvuitton.com/e16cffb3097bf5b61c49187d226bc38887fd5f71.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:49.451Z"
+  },
+  "https://iot-dev.louisvuitton.com/sitemap.xml": {
+    "path": "cache/iot-dev.louisvuitton.com/1e0ca60f9c7066edde6a34a7d41233ee324675a4.txt",
+    "status": "404",
+    "contentType": "",
+    "fetchedAt": "2026-01-08T09:00:49.693Z"
+  },
+  "https://iot.louisvuitton.com/sitemap.xml": {
+    "path": "cache/iot.louisvuitton.com/ce8df450cb4d9acf367a53cca2a7dea880d708e2.txt",
+    "status": "404",
+    "contentType": "",
+    "fetchedAt": "2026-01-08T09:00:49.859Z"
+  },
+  "https://it-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/it-ppt.louisvuitton.com/737188b962e71a50fab4b7b623db771e38beecab.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:49.873Z"
+  },
+  "https://iot-dev.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/iot-dev.louisvuitton.com/67126f32ee6250cd02921e2a7a8481a6d9c6b943.txt",
+    "status": "404",
+    "contentType": "",
+    "fetchedAt": "2026-01-08T09:00:49.895Z"
+  },
+  "https://it-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/it-ppt.louisvuitton.com/acab15349cb3ff59a6d31a314749e3f82ea004a1.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:49.922Z"
+  },
+  "https://iot.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/iot.louisvuitton.com/0e3bfea72a19aac135d2e23f5c7181f902e00768.txt",
+    "status": "404",
+    "contentType": "",
+    "fetchedAt": "2026-01-08T09:00:50.031Z"
+  },
+  "https://jp-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/jp-i3f.louisvuitton.com/37230145509658ceaf531700ed3ef336ef4c4c40.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:50.239Z"
+  },
+  "https://jp-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/jp-ppt.louisvuitton.com/e04a6faf8ccc8cf30c3d1f4101cfe60063d0c1a3.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:50.289Z"
+  },
+  "https://jp-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/jp-i3f.louisvuitton.com/8660e6bd29c6db17f1698797ce8a569ee63482ca.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:50.301Z"
+  },
+  "https://kr-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/kr-i3f.louisvuitton.com/587811ef852090b80509587b9213edfd4b85a5e8.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:50.341Z"
+  },
+  "https://jp-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/jp-ppt.louisvuitton.com/f457141ebfdbed80a1797fbdcd2a97c7dc9f6b13.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:50.357Z"
+  },
+  "https://kr-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/kr-i3f.louisvuitton.com/d60da1210d397505a20f6a99c364c0bc00c6f3f5.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:50.407Z"
+  },
+  "https://kr-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/kr-ppt.louisvuitton.com/ad0b6221e402e6524e96aae675b33f83db5e8654.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:50.408Z"
+  },
+  "https://kr-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/kr-ppt.louisvuitton.com/e7644cb0d4d1aefb7d7011722d32efafd166de1a.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:50.464Z"
+  },
+  "https://la-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/la-ppt.louisvuitton.com/78a68d0a15a995f6e41a39d34838c5312ce95cfd.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:50.612Z"
+  },
+  "https://la-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/la-ppt.louisvuitton.com/814947407c6e898ebe9ba28616d1d5ff4128fc8a.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:50.665Z"
+  },
+  "https://la.louisvuitton.com/robots.txt": {
+    "path": "cache/la.louisvuitton.com/4f95e7f0d83e3852309d4adc590f888cc9964a52.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:03:59.698Z"
+  },
+  "https://lu.louisvuitton.com/robots.txt": {
+    "path": "cache/lu.louisvuitton.com/4a091c69b52228d1f82ecc67748cbdd16d6cfab2.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:03:59.900Z"
+  },
+  "https://la.louisvuitton.com/content/louisvuitton/sitemap/esp_MX/sitemap-product.xml": {
+    "path": "cache/la.louisvuitton.com/212dac884917c1f2c809234cb066cadc7320b181.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:09:58.770Z"
+  },
+  "https://iot-prp.louisvuitton.com/robots.txt": {
+    "path": "cache/iot-prp.louisvuitton.com/79be580061df9af2ccc194c76bcd0d940cbfe624.html",
+    "status": "503",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:51.294Z"
+  },
+  "https://la.louisvuitton.com/content/louisvuitton/sitemap/esp_MX/sitemap-content.xml": {
+    "path": "cache/la.louisvuitton.com/1b6c59d671052e430efd7588e80e05a2ca0907d2.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:09:51.158Z"
+  },
+  "https://la.louisvuitton.com/content/louisvuitton/sitemap/esp_MX/sitemap-catalog.xml": {
+    "path": "cache/la.louisvuitton.com/07fa65465e8be81fe7dc76edc5279165275ff5b9.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:09:51.840Z"
+  },
+  "https://lv-iot-services-ncc-prp.louisvuitton.com/robots.txt": {
+    "path": "cache/lv-iot-services-ncc-prp.louisvuitton.com/e242f816d5759d5f0dc74b886e8587b29e7892ec.html",
+    "status": "404",
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-01-08T09:00:51.771Z"
+  },
+  "https://lu.louisvuitton.com/sitemap.xml": {
+    "path": "cache/lu.louisvuitton.com/3e692f46530376562eee145d6253d4e41bae434e.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:04:00.993Z"
+  },
+  "https://lv-iot-services-ncc-prp.louisvuitton.com/sitemap.xml": {
+    "path": "cache/lv-iot-services-ncc-prp.louisvuitton.com/da2809ee5774984ed9a12538a02ba6e5c9a02c4b.html",
+    "status": "404",
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-01-08T09:00:51.946Z"
+  },
+  "https://la.louisvuitton.com/content/louisvuitton/sitemap/esp_MX/sitemap-image.xml": {
+    "path": "cache/la.louisvuitton.com/b0720fd43a72ac58b11b7e446ad32584521c6056.xml",
+    "status": "200",
+    "contentType": "text/xml",
+    "fetchedAt": "2026-01-08T09:10:00.121Z"
+  },
+  "https://lu.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/lu.louisvuitton.com/3ae944e611620dd63f0081564719c7992473d29d.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:04:01.153Z"
+  },
+  "https://la.louisvuitton.com/sitemap.xml": {
+    "path": "cache/la.louisvuitton.com/7b98a00325c45285dd63ad07f90d5d1db5adb9c9.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:04:01.540Z"
+  },
+  "https://la.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/la.louisvuitton.com/ab9f05548cfccbb2b74917b4bf89dc24967ca1b7.txt",
+    "status": "404",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:04:01.590Z"
+  },
+  "https://lv-iot-services-ncc-prp.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/lv-iot-services-ncc-prp.louisvuitton.com/cb58298666ff36b9778eaba4e078277b4a87489b.html",
+    "status": "404",
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-01-08T09:00:52.101Z"
+  },
+  "https://me-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/me-ppt.louisvuitton.com/3be3f53e3aa824064fdfc62f9ce0489626edc506.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:52.472Z"
+  },
+  "https://iot-prp.louisvuitton.com/sitemap.xml": {
+    "path": "cache/iot-prp.louisvuitton.com/97eadb0ca8ef06db62a18497be904119a0ab27d1.html",
+    "status": "503",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:52.534Z"
+  },
+  "https://me-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/me-ppt.louisvuitton.com/5e889987de1f272664b58e5e75f0d677a81e8327.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:52.534Z"
+  },
+  "https://murakami.louisvuitton.com/robots.txt": {
+    "path": "cache/murakami.louisvuitton.com/f321e59c73a14f3feff7332cb195215593ae48da.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:04:00.526Z"
+  },
+  "https://my-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/my-ppt.louisvuitton.com/82b344aa1a64780b1fbe5fdc1dd85dc0abfbf49c.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:53.632Z"
+  },
+  "https://my-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/my-ppt.louisvuitton.com/7c012161daaf3d7b9d282fc73d85df36d076b0e3.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:53.687Z"
+  },
+  "https://murakami.louisvuitton.com/sitemap.xml": {
+    "path": "cache/murakami.louisvuitton.com/3d322aedd13cf29c0b56391796ff0ec51b82a5a7.html",
+    "status": "404",
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-01-08T09:04:01.284Z"
+  },
+  "https://iot-prp.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/iot-prp.louisvuitton.com/ecac2439f52e3a6c3326cb317d24949c4a186b3f.html",
+    "status": "503",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:53.822Z"
+  },
+  "https://murakami.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/murakami.louisvuitton.com/6e1021490321ff466e46e59a0a3ec615d24b914d.html",
+    "status": "404",
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-01-08T09:04:01.469Z"
+  },
+  "https://nz-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/nz-ppt.louisvuitton.com/6b5692bf302fcb85c971b8ce24666c729b3b113d.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:54.212Z"
+  },
+  "https://nz-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/nz-ppt.louisvuitton.com/8d156d598135a16781a89049dc7b8b563a69ebef.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:00:54.270Z"
+  },
+  "https://nowyours.louisvuitton.com/sitemap.xml": {
+    "path": "cache/nowyours.louisvuitton.com/f3b757c62211194862bb9682277a77d49eb6125d.html",
+    "status": "200",
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-01-08T09:00:56.986Z"
+  },
+  "https://myreport-prp.louisvuitton.com/sitemap.xml": {
+    "path": "cache/myreport-prp.louisvuitton.com/76ba92994bd3d1600c34910aaab0268a33f52916.html",
+    "status": "401",
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-01-08T09:00:57.391Z"
+  },
+  "https://myreport.louisvuitton.com/sitemap.xml": {
+    "path": "cache/myreport.louisvuitton.com/743d670cbad1cbe8940fff7c14773a24fea25e30.html",
+    "status": "401",
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-01-08T09:00:57.400Z"
+  },
+  "https://nowyours.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/nowyours.louisvuitton.com/c80c873edf9c7af57be10c3e8e6aae5f61e924b2.html",
+    "status": "200",
+    "contentType": "text/html; charset=UTF-8",
+    "fetchedAt": "2026-01-08T09:00:57.446Z"
+  },
+  "https://myreport-prp.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/myreport-prp.louisvuitton.com/e09083559a9513578199b687a7d66ad5e08e93c3.html",
+    "status": "401",
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-01-08T09:00:57.604Z"
+  },
+  "https://myreport.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/myreport.louisvuitton.com/fcfc759026e655f97cb4144a70fe115805fce059.html",
+    "status": "401",
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-01-08T09:00:57.688Z"
+  },
+  "https://org-b2c-tqt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/org-b2c-tqt.louisvuitton.com/e557e3869e5b770b1f506d6fb82ee078946ef560.html",
+    "status": "401",
+    "contentType": "text/html;charset=ISO-8859-1",
+    "fetchedAt": "2026-01-08T09:00:58.358Z"
+  },
+  "https://org-b2c-tqt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/org-b2c-tqt.louisvuitton.com/db1c176a461ee6183752ddb13a6aa15983f88e28.html",
+    "status": "401",
+    "contentType": "text/html;charset=ISO-8859-1",
+    "fetchedAt": "2026-01-08T09:00:58.552Z"
+  },
+  "https://org-www.louisvuitton.com/sitemap.xml": {
+    "path": "cache/org-www.louisvuitton.com/cf9ea648aa470e9a7120d9c403e2e54e0e588cad.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:02.206Z"
+  },
+  "https://org-www.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/org-www.louisvuitton.com/c37c4b4f33ea5447d7211c670dfba97bfe39f225.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:02.249Z"
+  },
+  "https://press.louisvuitton.com/robots.txt": {
+    "path": "cache/press.louisvuitton.com/6b10e56c585cdf67f6b44f061a8de9235e32d608.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:04:00.649Z"
+  },
+  "https://press.louisvuitton.com/sitemap.xml": {
+    "path": "cache/press.louisvuitton.com/daf47ff08d14b8976c5fa30cad5d17e7826cee90.xml",
+    "status": "200",
+    "contentType": "text/xml; charset=UTF-8",
+    "fetchedAt": "2026-01-08T09:04:01.407Z"
+  },
+  "https://press.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/press.louisvuitton.com/400fba31fe95bd0cdc553c526f0bdaed5afea6fd.xml",
+    "status": "200",
+    "contentType": "text/xml; charset=UTF-8",
+    "fetchedAt": "2026-01-08T09:04:02.323Z"
+  },
+  "https://press.louisvuitton.com/site.xml": {
+    "path": "cache/press.louisvuitton.com/39950de85c393f73904dd728ac1fdd4fdab9cd0d.xml",
+    "status": "200",
+    "contentType": "text/xml; charset=UTF-8",
+    "fetchedAt": "2026-01-08T09:09:57.391Z"
+  },
+  "https://press.louisvuitton.com/post.xml": {
+    "path": "cache/press.louisvuitton.com/b277175c06a5e4411846e10e288329acc32bcc66.xml",
+    "status": "200",
+    "contentType": "text/xml; charset=UTF-8",
+    "fetchedAt": "2026-01-08T09:09:57.391Z"
+  },
+  "https://press.louisvuitton.com/page.xml": {
+    "path": "cache/press.louisvuitton.com/7ee4730f89e07fd36c215044cf7605964d8f55b0.xml",
+    "status": "200",
+    "contentType": "text/xml; charset=UTF-8",
+    "fetchedAt": "2026-01-08T09:09:59.264Z"
+  },
+  "https://press.louisvuitton.com/taxonomy_category.xml": {
+    "path": "cache/press.louisvuitton.com/3b6ceee0410e6c62d6fe14022e81ada184886220.xml",
+    "status": "200",
+    "contentType": "text/xml; charset=UTF-8",
+    "fetchedAt": "2026-01-08T09:09:59.270Z"
+  },
+  "https://press.louisvuitton.com/post-sitemap.xml": {
+    "path": "cache/press.louisvuitton.com/2b0994b1430547040cd89efa23b3ddde520bea2a.xml",
+    "status": "200",
+    "contentType": "text/xml; charset=UTF-8",
+    "fetchedAt": "2026-01-08T09:09:59.271Z"
+  },
+  "https://press.louisvuitton.com/page-sitemap.xml": {
+    "path": "cache/press.louisvuitton.com/2726fdfea867f99418d7cf7807bf6596de68d1f9.xml",
+    "status": "200",
+    "contentType": "text/xml; charset=UTF-8",
+    "fetchedAt": "2026-01-08T09:09:59.273Z"
+  },
+  "https://prp.as-api.louisvuitton.com/robots.txt": {
+    "path": "cache/prp.as-api.louisvuitton.com/7ad76e3d4b401eea060e02015359495e8bd768f6.html",
+    "status": "404",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:11.126Z"
+  },
+  "https://prp.as-api.louisvuitton.com/sitemap.xml": {
+    "path": "cache/prp.as-api.louisvuitton.com/4ee8563464ee5340c93d3102778c9d581e5e7305.html",
+    "status": "404",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:11.374Z"
+  },
+  "https://press.louisvuitton.com/category-sitemap.xml": {
+    "path": "cache/press.louisvuitton.com/90f7e6ddb7d9278b040fb498f1871f0c7d10fbd3.xml",
+    "status": "200",
+    "contentType": "text/xml; charset=UTF-8",
+    "fetchedAt": "2026-01-08T09:09:59.275Z"
+  },
+  "https://prp.as-api.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/prp.as-api.louisvuitton.com/c5834c1575adbb8ea2b442cd1b1d472cc8a627b5.html",
+    "status": "404",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:11.606Z"
+  },
+  "https://press.louisvuitton.com/author-sitemap.xml": {
+    "path": "cache/press.louisvuitton.com/b748f1d3cfc57b2a48105ac8cf7f7668e44826e3.xml",
+    "status": "200",
+    "contentType": "text/xml; charset=UTF-8",
+    "fetchedAt": "2026-01-08T09:09:59.275Z"
+  },
+  "https://ru-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/ru-i3f.louisvuitton.com/569d018f489c280bfe6c425933af72afb3a6a8a3.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:13.077Z"
+  },
+  "https://ru-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/ru-ppt.louisvuitton.com/11ffd19307bb3e86772939c6b990f1c095e872a9.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:13.135Z"
+  },
+  "https://ru-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/ru-i3f.louisvuitton.com/4b8c8cdd7dae0fedcc2eb9587d7434be4e7c0caa.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:13.145Z"
+  },
+  "https://ru-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/ru-ppt.louisvuitton.com/f71e8518e02f8e1e00e1ea6e0b4dd340b8dc82f8.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:13.196Z"
+  },
+  "https://secure-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/secure-ppt.louisvuitton.com/9d0ac8251f483e41f6368c5a48e73e3f5058684f.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:13.583Z"
+  },
+  "https://secure-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/secure-ppt.louisvuitton.com/dc4eba9df1f46ae16b8a7ec8521f5f9dc2f3748f.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:13.634Z"
+  },
+  "https://sg-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/sg-ppt.louisvuitton.com/d9c687f941d887c5d2333335d24b07da2d70bf68.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:13.900Z"
+  },
+  "https://sg-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/sg-ppt.louisvuitton.com/589be657d7a10887409c7d0d0f53e8018486bbc1.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:13.957Z"
+  },
+  "https://pass-prp.louisvuitton.com/robots.txt": {
+    "path": "cache/pass-prp.louisvuitton.com/36e91511fbb1e5674fe31ec043620157550821cb.html",
+    "status": "504",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:13.962Z"
+  },
+  "https://secure-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/secure-i3f.louisvuitton.com/73a4273a08036729070c9e26cb0888f77b87a3d4.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:14.536Z"
+  },
+  "https://secure-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/secure-i3f.louisvuitton.com/bbd3671869f1d7aff0c5cd5e19e28fad4cb7d16a.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:14.629Z"
+  },
+  "https://pass-prp.louisvuitton.com/sitemap.xml": {
+    "path": "cache/pass-prp.louisvuitton.com/2276fbef1b1638c1e1d32ef686ee3f2741bfa6a2.txt",
+    "status": "404",
+    "contentType": "application/json; charset=utf-8",
+    "fetchedAt": "2026-01-08T09:03:14.991Z"
+  },
+  "https://th-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/th-ppt.louisvuitton.com/d51b4a5290dd0be25648ee5957493cefa0bfdee8.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:30.422Z"
+  },
+  "https://th-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/th-ppt.louisvuitton.com/95f078bfca0a4a316f7e5344f1ad509d2806e0c5.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:30.480Z"
+  },
+  "https://thfotadownload.louisvuitton.com/sitemap.xml": {
+    "path": "cache/thfotadownload.louisvuitton.com/14caf75d9bbdec5ea583d1fc65bdebcb0c7d472d.xml",
+    "status": "403",
+    "contentType": "application/xml",
+    "fetchedAt": "2026-01-08T09:09:59.275Z"
+  },
+  "https://tw-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/tw-i3f.louisvuitton.com/41991fb6a762bad402b5743dd461813713e3c035.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:51.055Z"
+  },
+  "https://tw-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/tw-i3f.louisvuitton.com/d7ad3d0039be7c6e0a513ed4fdc09e56d71dcea3.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:51.134Z"
+  },
+  "https://tw-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/tw-ppt.louisvuitton.com/b2c03b3a307bc23e8004350d6c0fbe75713d8668.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:51.592Z"
+  },
+  "https://tw-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/tw-ppt.louisvuitton.com/9a3d92f178f3a9f346620b5f52ff9062bf139973.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:51.655Z"
+  },
+  "https://uk-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/uk-i3f.louisvuitton.com/fe47a4921d8c502ac3c7115ef0845bf6cc072bd0.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:51.995Z"
+  },
+  "https://uk-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/uk-i3f.louisvuitton.com/d3c4ae1a377e359538960ef36528caf90e729fdf.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:52.074Z"
+  },
+  "https://uk-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/uk-ppt.louisvuitton.com/11bac36d40ab53378b6089fcfbe9cf487ce76a15.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:52.445Z"
+  },
+  "https://uk-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/uk-ppt.louisvuitton.com/cd4541ba4261b6b1561465fe6a480d6d2fe6ec41.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:52.497Z"
+  },
+  "https://us-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/us-i3f.louisvuitton.com/fbd56b09f03487913e0bbadc5b7d550a06e025d8.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:57.074Z"
+  },
+  "https://us-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/us-i3f.louisvuitton.com/a8ea3353f9b5f773a4cbf27ba20138bc02dc958e.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:57.143Z"
+  },
+  "https://us-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/us-ppt.louisvuitton.com/24e7048ebbbb3c5f9c9182d628294f96be931cc9.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:57.523Z"
+  },
+  "https://us-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/us-ppt.louisvuitton.com/81437cb1254431070298a7c5df09507c14662244.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:57.594Z"
+  },
+  "https://vn-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/vn-ppt.louisvuitton.com/13413224c12eb7ad9701284854839f551fd53fe3.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:57.873Z"
+  },
+  "https://vn-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/vn-ppt.louisvuitton.com/0c1fef5e1d86a93ea0269f3eed4f493134e310a5.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:57.935Z"
+  },
+  "https://www-i3f.louisvuitton.com/sitemap.xml": {
+    "path": "cache/www-i3f.louisvuitton.com/2e217601601f5ee37741f988a5fcb5461f58b9fb.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:58.067Z"
+  },
+  "https://www-ppt.louisvuitton.com/sitemap.xml": {
+    "path": "cache/www-ppt.louisvuitton.com/09c2c3320dbd387e5d67bc94ba37a8eea57f5f4b.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:58.195Z"
+  },
+  "https://www-i3f.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/www-i3f.louisvuitton.com/2d4aea7f67946166855d766c84621a9c3177b416.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:58.219Z"
+  },
+  "https://www-ppt.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/www-ppt.louisvuitton.com/1c7810263516ebae07c4474d026892bdb10980fb.html",
+    "status": "401",
+    "contentType": "text/html",
+    "fetchedAt": "2026-01-08T09:03:58.254Z"
+  },
+  "https://content-linestudio-prd.louisvuitton.com/robots.txt": {
+    "path": "cache/content-linestudio-prd.louisvuitton.com/4757a2192d595f55e7826c860d1d7e8fd41f088d.xml",
+    "status": "400",
+    "contentType": "application/xml",
+    "fetchedAt": "2026-01-08T09:04:00.459Z"
+  },
+  "https://content-linestudio-int.louisvuitton.com/robots.txt": {
+    "path": "cache/content-linestudio-int.louisvuitton.com/88883ddfe5444b74ba606bd930cc487857e31cc4.xml",
+    "status": "400",
+    "contentType": "application/xml",
+    "fetchedAt": "2026-01-08T09:04:00.552Z"
+  },
+  "https://yayoikusama.louisvuitton.com/robots.txt": {
+    "path": "cache/yayoikusama.louisvuitton.com/d7e7766c82c57fee35822df7279504d371ca0df8.txt",
+    "status": "200",
+    "contentType": "text/plain",
+    "fetchedAt": "2026-01-08T09:04:01.456Z"
+  },
+  "https://yayoikusama.louisvuitton.com/sitemap.xml": {
+    "path": "cache/yayoikusama.louisvuitton.com/43e9c2e565bd5ea72abae1ed01c68bd68edc2e27.html",
+    "status": "404",
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-01-08T09:04:01.909Z"
+  },
+  "https://yayoikusama.louisvuitton.com/sitemap_index.xml": {
+    "path": "cache/yayoikusama.louisvuitton.com/ffa837ab2bc6d8febc0b3c0a0a88502085aaae32.html",
+    "status": "404",
+    "contentType": "text/html; charset=utf-8",
+    "fetchedAt": "2026-01-08T09:04:02.080Z"
+  },
+  "https://thfotadownload.louisvuitton.com/robots.txt": {
+    "path": "cache/thfotadownload.louisvuitton.com/221cbc67b8a4a3986ca6944187b5bf9c9c1998ff.xml",
+    "status": "403",
+    "contentType": "application/xml",
+    "fetchedAt": "2026-01-08T09:04:03.411Z"
+  }
+}

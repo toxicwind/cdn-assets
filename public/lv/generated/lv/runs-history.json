@@ -1,0 +1,25 @@
+[
+  {
+    "timestamp": "2026-01-08T09:10:09.932Z",
+    "metrics": {
+      "added": 177706,
+      "processed": 220318,
+      "discovered": 151357,
+      "duplicates": 7541,
+      "duplicatesThisRun": 68961,
+      "removed": 0,
+      "purged": 177706,
+      "active": 0,
+      "total": 0
+    },
+    "totals": {
+      "images": 0,
+      "pages": 0
+    },
+    "mode": "pages",
+    "capture": {
+      "pages": true,
+      "images": false
+    }
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "origin": "https://int.as-api.louisvuitton.com",
+    "parsedAt": "2026-01-08T09:00:13.436Z",
+    "notes": [
+      "Noindex inside robots.txt is non-standard; captured verbatim for analysis.",
+      "Regexes are heuristic translations of robots patterns; crawler behavior may differ by vendor."
+    ]
+  },
+  "lines": [
+    {
+      "n": 1,
+      "raw": "<html>",
+      "type": "malformed"
+    },
+    {
+      "n": 2,
+      "raw": "<head><title>404 Not Found</title></head>",
+      "type": "malformed"
+    },
+    {
+      "n": 3,
+      "raw": "<body>",
+      "type": "malformed"
+    },
+    {
+      "n": 4,
+      "raw": "<center><h1>404 Not Found</h1></center>",
+      "type": "malformed"
+    },
+    {
+      "n": 5,
+      "raw": "</body>",
+      "type": "malformed"
+    },
+    {
+      "n": 6,
+      "raw": "</html>",
+      "type": "malformed"
+    },
+    {
+      "n": 7,
+      "raw": "",
+      "type": "blank"
+    }
+  ],
+  "groups": [],
+  "summary": {
+    "sitemaps": [],
+    "counts": {
+      "groups": 0,
+      "allows": 0,
+      "disallows": 0,
+      "noindexes": 0,
+      "sitemaps": 0,
+      "crawlDelay": 0
+    },
+    "crawlDelay": null,
+    "overlaps": []
+  }
+}

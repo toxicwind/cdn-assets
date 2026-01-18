@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "origin": "https://lv-iot-services-ncc-prp.louisvuitton.com",
+    "parsedAt": "2026-01-08T09:00:51.771Z",
+    "notes": [
+      "Noindex inside robots.txt is non-standard; captured verbatim for analysis.",
+      "Regexes are heuristic translations of robots patterns; crawler behavior may differ by vendor."
+    ]
+  },
+  "lines": [
+    {
+      "n": 1,
+      "raw": "<!DOCTYPE html>",
+      "type": "malformed"
+    },
+    {
+      "n": 2,
+      "raw": "<html lang=\"en\">",
+      "type": "malformed"
+    },
+    {
+      "n": 3,
+      "raw": "<head>",
+      "type": "malformed"
+    },
+    {
+      "n": 4,
+      "raw": "<meta charset=\"utf-8\">",
+      "type": "malformed"
+    },
+    {
+      "n": 5,
+      "raw": "<title>Error</title>",
+      "type": "malformed"
+    },
+    {
+      "n": 6,
+      "raw": "</head>",
+      "type": "malformed"
+    },
+    {
+      "n": 7,
+      "raw": "<body>",
+      "type": "malformed"
+    },
+    {
+      "n": 8,
+      "raw": "<pre>Cannot GET /robots.txt</pre>",
+      "type": "malformed"
+    },
+    {
+      "n": 9,
+      "raw": "</body>",
+      "type": "malformed"
+    },
+    {
+      "n": 10,
+      "raw": "</html>",
+      "type": "malformed"
+    },
+    {
+      "n": 11,
+      "raw": "",
+      "type": "blank"
+    }
+  ],
+  "groups": [],
+  "summary": {
+    "sitemaps": [],
+    "counts": {
+      "groups": 0,
+      "allows": 0,
+      "disallows": 0,
+      "noindexes": 0,
+      "sitemaps": 0,
+      "crawlDelay": 0
+    },
+    "crawlDelay": null,
+    "overlaps": []
+  }
+}

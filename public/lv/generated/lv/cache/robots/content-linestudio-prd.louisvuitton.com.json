@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "origin": "https://content-linestudio-prd.louisvuitton.com",
+    "parsedAt": "2026-01-08T09:04:00.459Z",
+    "notes": [
+      "Noindex inside robots.txt is non-standard; captured verbatim for analysis.",
+      "Regexes are heuristic translations of robots patterns; crawler behavior may differ by vendor."
+    ]
+  },
+  "lines": [
+    {
+      "n": 1,
+      "raw": "<?xml version=\"1.0\" encoding=\"utf-8\"?><Error><Code>OutOfRangeInput</Code><Message>One of the request inputs is out of range.",
+      "type": "malformed"
+    },
+    {
+      "n": 2,
+      "raw": "RequestId:9bf67171-701e-000d-527d-80072d000000",
+      "type": "directive",
+      "directive": "unknown",
+      "value": "9bf67171-701e-000d-527d-80072d000000"
+    },
+    {
+      "n": 3,
+      "raw": "Time:2026-01-08T09:04:00.2178297Z</Message></Error>",
+      "type": "directive",
+      "directive": "unknown",
+      "value": "2026-01-08T09:04:00.2178297Z</Message></Error>"
+    }
+  ],
+  "groups": [],
+  "summary": {
+    "sitemaps": [],
+    "counts": {
+      "groups": 0,
+      "allows": 0,
+      "disallows": 0,
+      "noindexes": 0,
+      "sitemaps": 0,
+      "crawlDelay": 0
+    },
+    "crawlDelay": null,
+    "overlaps": []
+  }
+}

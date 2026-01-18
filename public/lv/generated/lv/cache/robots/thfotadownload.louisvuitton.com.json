@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "origin": "https://thfotadownload.louisvuitton.com",
+    "parsedAt": "2026-01-08T09:04:03.411Z",
+    "notes": [
+      "Noindex inside robots.txt is non-standard; captured verbatim for analysis.",
+      "Regexes are heuristic translations of robots patterns; crawler behavior may differ by vendor."
+    ]
+  },
+  "lines": [
+    {
+      "n": 1,
+      "raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+      "type": "malformed"
+    },
+    {
+      "n": 2,
+      "raw": "<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>0SP465RTG4V4ZZF9</RequestId><HostId>5QaaiZ9lol+q0c7gdN0n7Nu3LOwPmRMDUgyhtIVyWojzqX/conTul9pRAwrwG0Hl</HostId></Error>",
+      "type": "malformed"
+    }
+  ],
+  "groups": [],
+  "summary": {
+    "sitemaps": [],
+    "counts": {
+      "groups": 0,
+      "allows": 0,
+      "disallows": 0,
+      "noindexes": 0,
+      "sitemaps": 0,
+      "crawlDelay": 0
+    },
+    "crawlDelay": null,
+    "overlaps": []
+  }
+}

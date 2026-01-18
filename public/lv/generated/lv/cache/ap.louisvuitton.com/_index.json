@@ -1,0 +1,11 @@
+{
+  "host": "ap.louisvuitton.com",
+  "discoveredAt": "2026-01-08T09:04:42.364Z",
+  "robotsInfo": {
+    "url": "https://ap.louisvuitton.com/robots.txt",
+    "found": true
+  },
+  "sitemaps": [
+    "https://ap.louisvuitton.com/content/louisvuitton/sitemap/eng_SG/sitemap.xml"
+  ]
+}

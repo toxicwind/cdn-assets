@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "origin": "https://iot-prp.louisvuitton.com",
+    "parsedAt": "2026-01-08T09:00:51.295Z",
+    "notes": [
+      "Noindex inside robots.txt is non-standard; captured verbatim for analysis.",
+      "Regexes are heuristic translations of robots patterns; crawler behavior may differ by vendor."
+    ]
+  },
+  "lines": [
+    {
+      "n": 1,
+      "raw": "<HTML><HEAD><TITLE>Error</TITLE></HEAD><BODY>",
+      "type": "malformed"
+    },
+    {
+      "n": 2,
+      "raw": "An error occurred while processing your request.<p>",
+      "type": "malformed"
+    },
+    {
+      "n": 3,
+      "raw": "Reference&#32;&#35;30&#46;2e8d2117&#46;1767862850&#46;1e210fd2",
+      "type": "malformed"
+    },
+    {
+      "n": 4,
+      "raw": "<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;30&#46;2e8d2117&#46;1767862850&#46;1e210fd2</P>",
+      "type": "malformed"
+    },
+    {
+      "n": 5,
+      "raw": "</BODY></HTML>",
+      "type": "malformed"
+    },
+    {
+      "n": 6,
+      "raw": "",
+      "type": "blank"
+    }
+  ],
+  "groups": [],
+  "summary": {
+    "sitemaps": [],
+    "counts": {
+      "groups": 0,
+      "allows": 0,
+      "disallows": 0,
+      "noindexes": 0,
+      "sitemaps": 0,
+      "crawlDelay": 0
+    },
+    "crawlDelay": null,
+    "overlaps": []
+  }
+}

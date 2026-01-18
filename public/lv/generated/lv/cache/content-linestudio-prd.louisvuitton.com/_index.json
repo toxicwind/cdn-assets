@@ -1,0 +1,12 @@
+{
+  "host": "content-linestudio-prd.louisvuitton.com",
+  "discoveredAt": "2026-01-08T09:04:42.364Z",
+  "robotsInfo": {
+    "url": "https://content-linestudio-prd.louisvuitton.com/robots.txt",
+    "found": false
+  },
+  "sitemaps": [
+    "https://content-linestudio-prd.louisvuitton.com/sitemap.xml",
+    "https://content-linestudio-prd.louisvuitton.com/sitemap_index.xml"
+  ]
+}

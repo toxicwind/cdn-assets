@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "origin": "https://press.louisvuitton.com",
+    "parsedAt": "2026-01-08T09:04:00.649Z",
+    "notes": [
+      "Noindex inside robots.txt is non-standard; captured verbatim for analysis.",
+      "Regexes are heuristic translations of robots patterns; crawler behavior may differ by vendor."
+    ]
+  },
+  "lines": [
+    {
+      "n": 1,
+      "raw": "User-agent: *",
+      "type": "directive",
+      "directive": "user-agent",
+      "value": "*"
+    },
+    {
+      "n": 2,
+      "raw": "Disallow: /",
+      "type": "directive",
+      "directive": "disallow",
+      "value": "/"
+    },
+    {
+      "n": 3,
+      "raw": "# BEGIN ROBOTS",
+      "type": "comment"
+    },
+    {
+      "n": 4,
+      "raw": "User-agent: *",
+      "type": "directive",
+      "directive": "user-agent",
+      "value": "*"
+    },
+    {
+      "n": 5,
+      "raw": "Disallow: /?s=*",
+      "type": "directive",
+      "directive": "disallow",
+      "value": "/?s=*"
+    },
+    {
+      "n": 6,
+      "raw": "# END ROBOTS",
+      "type": "comment"
+    },
+    {
+      "n": 7,
+      "raw": "",
+      "type": "blank"
+    }
+  ],
+  "groups": [
+    {
+      "userAgents": [
+        "*"
+      ],
+      "rules": [
+        {
+          "type": "disallow",
+          "value": "/",
+          "info": {
+            "hasWildcard": false,
+            "hasQuery": false,
+            "pathLike": true,
+            "endsWithEquals": false,
+            "anchor": "site-root-or-below",
+            "scope": "absolute-path"
+          },
+          "regex": "^/",
+          "example": "https://press.louisvuitton.com/"
+        }
+      ],
+      "sitemaps": []
+    },
+    {
+      "userAgents": [
+        "*"
+      ],
+      "rules": [
+        {
+          "type": "disallow",
+          "value": "/?s=*",
+          "info": {
+            "hasWildcard": true,
+            "hasQuery": true,
+            "pathLike": true,
+            "endsWithEquals": false,
+            "queryKeys": [
+              "s"
+            ],
+            "anchor": "site-root-or-below",
+            "scope": "absolute-path"
+          },
+          "regex": "^/\\?s=.*",
+          "example": "https://press.louisvuitton.com/?s=x"
+        }
+      ],
+      "sitemaps": []
+    }
+  ],
+  "summary": {
+    "sitemaps": [],
+    "counts": {
+      "groups": 2,
+      "allows": 0,
+      "disallows": 2,
+      "noindexes": 0,
+      "sitemaps": 0,
+      "crawlDelay": 0
+    },
+    "crawlDelay": null,
+    "overlaps": []
+  }
+}

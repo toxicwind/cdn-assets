@@ -1,0 +1,14 @@
+{
+  "host": "jp.louisvuitton.com",
+  "discoveredAt": "2026-01-08T09:04:42.354Z",
+  "robotsInfo": {
+    "url": "https://jp.louisvuitton.com/robots.txt",
+    "found": true
+  },
+  "sitemaps": [
+    "https://jp.louisvuitton.com/content/louisvuitton/sitemap/jpn_JP/sitemap-product.xml",
+    "https://jp.louisvuitton.com/content/louisvuitton/sitemap/jpn_JP/sitemap-content.xml",
+    "https://jp.louisvuitton.com/content/louisvuitton/sitemap/jpn_JP/sitemap-catalog.xml",
+    "https://jp.louisvuitton.com/content/louisvuitton/sitemap/jpn_JP/sitemap-image.xml"
+  ]
+}

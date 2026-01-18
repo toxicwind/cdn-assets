@@ -1,0 +1,18 @@
+{
+  "host": "press.louisvuitton.com",
+  "discoveredAt": "2026-01-08T09:04:42.365Z",
+  "robotsInfo": {
+    "url": "https://press.louisvuitton.com/robots.txt",
+    "found": false
+  },
+  "sitemaps": [
+    "https://press.louisvuitton.com/site.xml",
+    "https://press.louisvuitton.com/post.xml",
+    "https://press.louisvuitton.com/page.xml",
+    "https://press.louisvuitton.com/taxonomy_category.xml",
+    "https://press.louisvuitton.com/post-sitemap.xml",
+    "https://press.louisvuitton.com/page-sitemap.xml",
+    "https://press.louisvuitton.com/category-sitemap.xml",
+    "https://press.louisvuitton.com/author-sitemap.xml"
+  ]
+}

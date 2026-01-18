@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "origin": "https://yayoikusama.louisvuitton.com",
+    "parsedAt": "2026-01-08T09:04:01.457Z",
+    "notes": [
+      "Noindex inside robots.txt is non-standard; captured verbatim for analysis.",
+      "Regexes are heuristic translations of robots patterns; crawler behavior may differ by vendor."
+    ]
+  },
+  "lines": [
+    {
+      "n": 1,
+      "raw": "User-agent: *",
+      "type": "directive",
+      "directive": "user-agent",
+      "value": "*"
+    },
+    {
+      "n": 2,
+      "raw": "Allow: /",
+      "type": "directive",
+      "directive": "allow",
+      "value": "/"
+    },
+    {
+      "n": 3,
+      "raw": "Disallow: /admin/",
+      "type": "directive",
+      "directive": "disallow",
+      "value": "/admin/"
+    },
+    {
+      "n": 4,
+      "raw": "",
+      "type": "blank"
+    },
+    {
+      "n": 5,
+      "raw": "Sitemap: https://app.urlgeni.us/sitemap.xml",
+      "type": "directive",
+      "directive": "sitemap",
+      "value": "https://app.urlgeni.us/sitemap.xml"
+    },
+    {
+      "n": 6,
+      "raw": "",
+      "type": "blank"
+    }
+  ],
+  "groups": [
+    {
+      "userAgents": [
+        "*"
+      ],
+      "rules": [
+        {
+          "type": "allow",
+          "value": "/",
+          "info": {
+            "hasWildcard": false,
+            "hasQuery": false,
+            "pathLike": true,
+            "endsWithEquals": false,
+            "anchor": "site-root-or-below",
+            "scope": "absolute-path"
+          },
+          "regex": "^/",
+          "example": "https://yayoikusama.louisvuitton.com/"
+        },
+        {
+          "type": "disallow",
+          "value": "/admin/",
+          "info": {
+            "hasWildcard": false,
+            "hasQuery": false,
+            "pathLike": true,
+            "endsWithEquals": false,
+            "anchor": "site-root-or-below",
+            "scope": "absolute-path"
+          },
+          "regex": "^/admin/",
+          "example": "https://yayoikusama.louisvuitton.com/admin/"
+        }
+      ],
+      "sitemaps": [
+        "https://app.urlgeni.us/sitemap.xml"
+      ]
+    }
+  ],
+  "summary": {
+    "sitemaps": [
+      "https://app.urlgeni.us/sitemap.xml"
+    ],
+    "counts": {
+      "groups": 1,
+      "allows": 1,
+      "disallows": 1,
+      "noindexes": 0,
+      "sitemaps": 1,
+      "crawlDelay": 0
+    },
+    "crawlDelay": null,
+    "overlaps": []
+  }
+}

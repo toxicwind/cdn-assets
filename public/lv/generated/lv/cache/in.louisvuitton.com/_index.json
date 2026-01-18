@@ -1,0 +1,14 @@
+{
+  "host": "in.louisvuitton.com",
+  "discoveredAt": "2026-01-08T09:04:42.355Z",
+  "robotsInfo": {
+    "url": "https://in.louisvuitton.com/robots.txt",
+    "found": true
+  },
+  "sitemaps": [
+    "https://in.louisvuitton.com/content/louisvuitton/sitemap/eng_IN/sitemap-product.xml",
+    "https://in.louisvuitton.com/content/louisvuitton/sitemap/eng_IN/sitemap-content.xml",
+    "https://in.louisvuitton.com/content/louisvuitton/sitemap/eng_IN/sitemap-catalog.xml",
+    "https://in.louisvuitton.com/content/louisvuitton/sitemap/eng_IN/sitemap-image.xml"
+  ]
+}

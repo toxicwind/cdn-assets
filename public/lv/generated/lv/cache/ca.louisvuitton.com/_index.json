@@ -1,0 +1,18 @@
+{
+  "host": "ca.louisvuitton.com",
+  "discoveredAt": "2026-01-08T09:04:42.354Z",
+  "robotsInfo": {
+    "url": "https://ca.louisvuitton.com/robots.txt",
+    "found": true
+  },
+  "sitemaps": [
+    "https://ca.louisvuitton.com/content/louisvuitton/sitemap/fra_CA/sitemap-product.xml",
+    "https://ca.louisvuitton.com/content/louisvuitton/sitemap/fra_CA/sitemap-content.xml",
+    "https://ca.louisvuitton.com/content/louisvuitton/sitemap/fra_CA/sitemap-catalog.xml",
+    "https://ca.louisvuitton.com/content/louisvuitton/sitemap/fra_CA/sitemap-image.xml",
+    "https://ca.louisvuitton.com/content/louisvuitton/sitemap/eng_CA/sitemap-product.xml",
+    "https://ca.louisvuitton.com/content/louisvuitton/sitemap/eng_CA/sitemap-content.xml",
+    "https://ca.louisvuitton.com/content/louisvuitton/sitemap/eng_CA/sitemap-catalog.xml",
+    "https://ca.louisvuitton.com/content/louisvuitton/sitemap/eng_CA/sitemap-image.xml"
+  ]
+}
